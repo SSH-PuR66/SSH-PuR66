@@ -1,18 +1,14 @@
 # Sergio Rodriguez
 
-**Sergio Rodriguez · SSH-PuR66** — author of the original studies below and maintainer of the repositories linked here. Forks identify their upstream authors and my contribution separately.
+I study cybersecurity at Iona University and am looking for a summer 2027 internship in reverse engineering or vulnerability research. I use Ghidra, C and Python to trace what compiled code does and check it against what a run actually recorded.
 
-### Offensive security · vulnerability research · adversarial evaluation
+[Portfolio](https://sergrdz.pages.dev/) · [Research workbench](https://sergrdz.pages.dev/workbench) · [Scoped paid projects](https://sergrdz.pages.dev/work-with-me) · [Email](mailto:sergio.w.rdz@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sergio-rodriguez-453551275)
 
-I trace attacker-controlled inputs across trust boundaries, build the smallest failing case, and turn the result into a regression you can run.
+## Recent investigations
 
-I’m an Iona University undergraduate pursuing security research and red-team internships. My public work connects C and Python, Ghidra analysis, protocol behavior, stateful authorization, and instruction-boundary experiments. The source and evidence are the starting point.
+**Which process wrote `MediumInstStart.exe`?** In one public SHARDLOADER run, `Project Proposal.exe` wrote a file with the same SHA-256 as itself. I checked the writer against the process tree. The 72 KB file pictured in the original report remains unidentified. [File event, hash and process tree](https://sergrdz.pages.dev/labs/binary-boundary/shardloader-disk/#writer-records)
 
-[Portfolio](https://sergrdz.pages.dev/) · [Scoped paid projects](https://sergrdz.pages.dev/work-with-me) · [Research workbench](https://sergrdz.pages.dev/workbench.html) · [Email](mailto:sergio.w.rdz@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sergio-rodriguez-453551275)
-
-[Open Prompt Boundary](https://sergrdz.pages.dev/labs/prompt-boundary/) — compare retrieved-document instruction smuggling and forged tool-result roles in a deterministic model with vulnerable and fixed paths. Entry 003 adds role-serialization controls; 33 checks exercise the local fixture.
-
-[Enter Attack Atlas](https://sergrdz.pages.dev/labs/attack-atlas/) — Faultline, Sealbreak, and False Colors turn three trust-boundary failures into interactive visual studies.
+**Which urllib3 upgrade fixed both issues?** Version 2.7.0 fixed a redirect that forwarded sensitive headers. Version 2.8.0 added the limit on chunk-line length. I checked the tagged parser against the upstream advisory and found a one-digit discrepancy. The code enforces 65,536 bytes. [Release comparison](https://sergrdz.pages.dev/labs/cve-replay/#release-guidance) · [Parser limit and upstream sources](https://sergrdz.pages.dev/labs/cve-replay/chunk-lines/#boundary-title)
 
 ## Four investigations to start with
 
@@ -23,7 +19,7 @@ I’m an Iona University undergraduate pursuing security research and red-team i
 | **[Sealbreak](https://github.com/SSH-PuR66/countersign)** | A valid tool name survives a changed target, argument, caller, or replay. | Python/HMAC/SQLite reference gate, controlled adversarial vectors, and recorded tests for input ownership, concurrent and cross-process replay, and evidence integrity. [Inspect the decisions](https://sergrdz.pages.dev/labs/call-boundary/). |
 | **[Afterimage](https://github.com/SSH-PuR66/afterimage)** | Sensitive headers cross a redirect boundary; chunk framing changes across a published fix. | Pinned upstream wheels, before/after results, benign controls, and original reporter attribution. 12 redirect cases and 32 chunk-framing cases. [Inspect the study](https://sergrdz.pages.dev/labs/cve-replay/). |
 
-**Read the evidence:** Prompt Boundary is a deterministic instruction-boundary model. Faultline and Sealbreak are original controlled experiments. Afterimage independently reproduces published urllib3 issues. Each study identifies what was tested and where its results stop.
+Prompt Boundary uses a deterministic instruction-boundary model. Faultline covers original C fixtures and publicly documented malware. Sealbreak tests a reference approval gate, and Afterimage independently reproduces published urllib3 issues. Forks identify their upstream authors and my contribution separately.
 
 ## How I investigate
 
@@ -36,6 +32,10 @@ I’m an Iona University undergraduate pursuing security research and red-team i
 The hard part is separating a convincing explanation from a result that survives another run.
 
 ## Interactive systems
+
+[Three failing checks](https://sergrdz.pages.dev/labs/attack-atlas/) lets you change a 32-bit range, an approved request or the source of an event, then compare the original and corrected decisions.
+
+[Prompt Boundary](https://sergrdz.pages.dev/labs/prompt-boundary/) compares retrieved-document instruction smuggling and forged tool-result roles in a deterministic model. Entry 003 adds role-serialization controls. Its 33 checks exercise the local fixture.
 
 [Monstros Arena](https://sergrdz.pages.dev/labs/monstros/?play=1) is a playable WebGL 2 vehicle duel with keyboard and touch driving, acceleration/reverse/braking, rechargeable boost, independent aim, firing, a progressing arcade opponent, and a garage for inspecting sculpted truck geometry. The v2 replay records canonical player inputs and reruns them to verify outcomes; the original autonomous v1 Watch mode remains available. Eighty-four checks cover both engines, hostile replay inputs, geometry, damage and bounded effects. Licensed historical references remain separate from fictional game mechanics and [Cartel Kit's model audit](https://sergrdz.pages.dev/case-studies/cartelkit). [Source and tests](https://github.com/SSH-PuR66/SSH-PuR66/tree/main/labs/monstros).
 
