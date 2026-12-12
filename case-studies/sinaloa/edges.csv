@@ -1,0 +1,173 @@
+source_id,target_id,relationship,confidence,date_observed,source_ref,basis
+F02,F01,faction_of,CONFIRMED,2025-06-09,T01,Treasury identifies the faction within the umbrella organization.
+F03,F01,faction_of,CONFIRMED,2025-09-18,T02,Treasury designates the faction and distinguishes its rival.
+F02,F03,in_conflict_with,CONFIRMED,2026-09-29,T03,Treasury reports factional conflict. The direction of this label has no military significance.
+P01,F02,named_as_leader_of,CONFIRMED,2025-06-09,T01,Leadership attribution at the date of the sanctions action.
+P02,F02,named_as_leader_of,CONFIRMED,2025-06-09,T01,Leadership attribution at the date of the sanctions action.
+P32,F02,historically_associated_with,CONFIRMED,2026-02-26,J04,Historical membership alleged in count 1.
+P33,F02,historically_associated_with,CONFIRMED,2026-02-26,J04,Historical membership alleged in count 1.
+P32,F01,entered_plea_in_cartel_case,CONFIRMED,2025-07-11,J02,DOJ reports a guilty plea. This edge describes adjudication only.
+P33,F01,entered_plea_in_cartel_case,CONFIRMED,2025-12-02,J03,"Plea on 1 December, announced on 2 December."
+P31,F01,sentenced_as_cofounder_of,CONFIRMED,2026-07-20,J01,DOJ reports a life sentence.
+P03,F03,named_as_leader_of,CONFIRMED,2026-09-29,T03,Treasury attributes faction leadership.
+P25,P03,adviser_to,CONFIRMED,2026-09-29,T03,Treasury identifies a trusted adviser.
+P26,F03,security_lead_for,CONFIRMED,2026-09-29,T03,Treasury identifies the role at publication.
+P27,P03,associated_with,CONFIRMED,2026-09-29,T03,Treasury describes a close association.
+P04,F04,leads_per_treasury,CONFIRMED,2026-09-29,T03,Treasury identifies the commander.
+F04,F03,subfaction_of,CONFIRMED,2026-09-29,T03,Treasury explicitly identifies the subfaction.
+F04,L04,attributed_area,CONFIRMED,2026-09-29,T03,Attributed geographic presence. No boundary or current control implied.
+P05,F03,regional_leader_for,CONFIRMED,2025-09-18,T02,Treasury attributes regional leadership.
+P06,F03,regional_leader_for,CONFIRMED,2025-09-18,T02,Treasury attributes regional leadership.
+P05,L03,plaza_role_in,CONFIRMED,2026-09-29,T03,Treasury identifies joint regional leadership.
+P06,L03,plaza_role_in,CONFIRMED,2026-09-29,T03,Treasury identifies joint regional leadership.
+P06,L02,attributed_area,CONFIRMED,2025-09-18,T02,Treasury describes a regional role through associates.
+P17,P06,regional_associate_of,CONFIRMED,2025-09-18,T02,Treasury identifies local associates.
+P18,P06,regional_associate_of,CONFIRMED,2025-09-18,T02,Treasury identifies local associates.
+P17,P16,works_with,CONFIRMED,2025-09-18,T02,Treasury describes collaboration in the municipality.
+P18,P16,works_with,CONFIRMED,2025-09-18,T02,Treasury describes collaboration in the municipality.
+P16,P04,provided_financial_services_to,CONFIRMED,2025-09-18,T02,Treasury attributes services. No specific transaction or account assigned.
+P16,P05,provided_financial_services_to,CONFIRMED,2025-09-18,T02,Treasury attributes services. No specific transaction or account assigned.
+P16,P06,provided_financial_services_to,CONFIRMED,2025-09-18,T02,Treasury attributes services. No specific transaction or account assigned.
+P16,P05,extortion_collection_attributed_for,CONFIRMED,2025-09-18,T02,Treasury attributes joint collections. No amount given.
+P16,P06,extortion_collection_attributed_for,CONFIRMED,2025-09-18,T02,Treasury attributes joint collections. No amount given.
+P44,P05,extortion_collection_attributed_for,CONFIRMED,2025-09-18,T02,Treasury attributes joint collections. No amount given.
+P44,P06,extortion_collection_attributed_for,CONFIRMED,2025-09-18,T02,Treasury attributes joint collections. No amount given.
+P45,P05,extortion_collection_attributed_for,CONFIRMED,2025-09-18,T02,Treasury attributes joint collections. No amount given.
+P45,P06,extortion_collection_attributed_for,CONFIRMED,2025-09-18,T02,Treasury attributes joint collections. No amount given.
+P45,L02,former_mayor_of,CONFIRMED,2025-09-18,T02,Historical public office.
+P21,P06,lieutenant_for,CONFIRMED,2026-09-29,T03,Treasury names the regional support group.
+P22,P06,lieutenant_for,CONFIRMED,2026-09-29,T03,Treasury names the regional support group.
+P23,P06,lieutenant_for,CONFIRMED,2026-09-29,T03,Treasury names the regional support group.
+P21,P05,lieutenant_for,CONFIRMED,2026-09-29,T03,Same Treasury account of the two regional leaders.
+P22,P05,lieutenant_for,CONFIRMED,2026-09-29,T03,Same Treasury account of the two regional leaders.
+P23,P05,lieutenant_for,CONFIRMED,2026-09-29,T03,Same Treasury account of the two regional leaders.
+P20,P21,exchange_services_attributed_for,CONFIRMED,2026-09-29,T03,Treasury describes a value transfer arrangement. No specific foreign counterparty supplied here.
+P20,P06,exchange_services_attributed_for,CONFIRMED,2026-09-29,T03,Treasury describes a value transfer arrangement. No specific foreign counterparty supplied here.
+P20,C12,operates_per_treasury,CONFIRMED,2026-09-29,T03,Treasury identifies an exchange business.
+P13,F02,regional_leader_for,CONFIRMED,2025-06-09,T01,Treasury attribution from June 2025.
+P13,L01,plaza_role_in,CONFIRMED,2025-06-09,T01,Treasury describes a city role at publication.
+P14,P13,financed_per_treasury,CONFIRMED,2025-06-09,T01,Treasury describes financing at publication.
+P15,P14,nominee_for,CONFIRMED,2025-06-09,T01,No assignment to an individual company inferred.
+P28,L05,arrested_in,CONFIRMED,2026-11-21,J05,DOJ reports arrests on 20 November 2026. Charges are allegations.
+P29,L05,arrested_in,CONFIRMED,2026-11-21,J05,DOJ reports arrests on 20 November 2026. Charges are allegations.
+P28,F01,alleged_leader_of,CONFIRMED,2026-11-21,J05,Alleged leadership in the arrest announcement.
+P28,F06,reported_historical_leader_of,MODERATE,2026-11-22,R01,Named analyst in regional reporting. No successor assumed.
+F06,F03,reported_ally_of,MODERATE,2026-11-22,R01,Single analyst assessment. Alliance does not establish subordination.
+P30,L06,former_plaza_role_alleged_in,CONFIRMED,2026-03-03,J15,Historical role alleged in the indictment announcement.
+P30,F05,alleged_former_leader_of,CONFIRMED,2026-02-26,J04,Historical leadership allegation in count 1.
+F05,F02,historically_supported_as_alleged,CONFIRMED,2026-02-26,J04,Count 1 describes earlier Guzmán faction ties. No enduring exclusive affiliation inferred.
+P28,F05,alleged_joint_deployment_of,CONFIRMED,2026-02-26,J04,Count 1 paragraph 6 alleges service to multiple factions from roughly May 2025 through at least January 2026.
+P30,F05,alleged_joint_deployment_of,CONFIRMED,2026-02-26,J04,Historical leadership allegation in count 1.
+P30,F02,historical_membership_alleged,CONFIRMED,2026-02-26,J04,Count 1 dates the association to approximately 2017 through May 2025.
+P07,F02,principal_launderer_per_treasury,CONFIRMED,2026-05-20,T04,A succession described by Treasury in May 2026.
+P07,P43,succeeded_in_finance_role,CONFIRMED,2026-05-20,T04,Treasury specifically describes replacement in this function.
+P08,P07,associate_of,CONFIRMED,2026-05-20,T04,Treasury describes an association.
+P09,P07,broker_for_network_of,CONFIRMED,2026-05-20,T04,Treasury identifies a principal broker.
+P10,P07,adviser_to,CONFIRMED,2026-05-20,T04,Treasury describes advisory and collection functions.
+P11,P10,nominee_for,CONFIRMED,2026-05-20,T04,Treasury identifies two nominees without a one-to-one assignment here.
+P12,P10,nominee_for,CONFIRMED,2026-05-20,T04,Treasury identifies two nominees without a one-to-one assignment here.
+P10,C25,indirect_control_per_treasury,CONFIRMED,2026-05-20,T04,Treasury describes indirect control through nominees.
+P10,C26,indirect_control_per_treasury,CONFIRMED,2026-05-20,T04,Treasury describes indirect control through nominees.
+P14,C01,linked_by_ofac_to,CONFIRMED,2025-06-09,S01,Listed corporate link. Ownership percentage unspecified.
+P14,C02,linked_by_ofac_to,CONFIRMED,2025-06-09,S01,Listed corporate link. Ownership percentage unspecified.
+P14,C03,linked_by_ofac_to,CONFIRMED,2025-06-09,S01,Listed corporate link. Ownership percentage unspecified.
+C01,L01,listed_in,CONFIRMED,2025-06-09,S01,"OFAC business location, municipality only."
+C02,L01,listed_in,CONFIRMED,2025-06-09,S01,"OFAC business location, municipality only."
+C03,L01,listed_in,CONFIRMED,2025-06-09,S01,"OFAC business location, municipality only."
+P16,C04,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,Distinct companies linked to a common person.
+P16,C05,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,Distinct companies linked to a common person.
+P16,C06,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,Distinct companies linked to a common person.
+P16,C07,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,Distinct companies linked to a common person.
+C04,L02,listed_in,CONFIRMED,2025-09-18,S02,"OFAC business location, municipality only."
+C05,L02,listed_in,CONFIRMED,2025-09-18,S02,"OFAC business location, municipality only."
+C06,L03,listed_in,CONFIRMED,2025-09-18,S02,"OFAC business location, municipality only."
+C07,L03,listed_in,CONFIRMED,2025-09-18,S02,"OFAC business location, municipality only."
+P19,P16,business_partner_of,CONFIRMED,2026-09-29,T03,Treasury explicitly describes the partnership.
+P19,C08,linked_by_ofac_to,CONFIRMED,2026-09-29,S03,Listing identifies a link. No ownership percentage inferred.
+P19,C09,linked_by_ofac_to,CONFIRMED,2026-09-29,S03,Listing identifies a link. No ownership percentage inferred.
+P19,C10,linked_by_ofac_to,CONFIRMED,2026-09-29,S03,Listing identifies a link. No ownership percentage inferred.
+P19,C11,linked_by_ofac_to,CONFIRMED,2026-09-29,S03,Listing identifies a link. No ownership percentage inferred.
+C08,L03,listed_in,CONFIRMED,2026-09-29,S03,"OFAC business location, municipality only."
+C09,L03,listed_in,CONFIRMED,2026-09-29,S03,"OFAC business location, municipality only."
+C10,L03,listed_in,CONFIRMED,2026-09-29,S03,"OFAC business location, municipality only."
+C11,L03,listed_in,CONFIRMED,2026-09-29,S03,"OFAC business location, municipality only."
+C12,L03,listed_in,CONFIRMED,2026-09-29,S03,"OFAC business location, municipality only."
+P24,F01,attributed_role_in,CONFIRMED,2026-09-29,T03,Treasury describes a senior cartel role without assigning a faction here.
+P24,C13,owner_per_treasury,CONFIRMED,2026-09-29,T03,Treasury explicitly attributes ownership.
+P24,C14,owner_per_treasury,CONFIRMED,2026-09-29,T03,Treasury explicitly attributes ownership.
+C13,L04,listed_in,CONFIRMED,2026-09-29,S03,Exchange location in OFAC entry.
+C14,L07,listed_in,CONFIRMED,2026-09-29,S03,Transport company location in OFAC entry.
+P35,C15,co_owner_per_treasury,CONFIRMED,2025-10-06,T05,Treasury describes retained structures after the earlier action.
+P35,C16,co_owner_per_treasury,CONFIRMED,2025-10-06,T05,Treasury describes retained structures after the earlier action.
+P35,F02,worked_for_per_treasury,CONFIRMED,2025-10-06,T05,Treasury account of historical activity.
+P41,C17,linked_by_ofac_to,CONFIRMED,2025-10-06,S05,OFAC names a relationship without establishing the precise corporate office.
+P41,C17,reported_board_chair_of,MODERATE,2025-10-28,R10,Single regional review of commercial registry filings. Filing not independently obtained.
+P46,P47,nominee_for,CONFIRMED,2025-10-06,T05,Treasury identifies this nominal substitution.
+P35,P47,sibling_of,CONFIRMED,2025-10-06,T05,Family relationship only.
+P34,C18,linked_by_ofac_to,CONFIRMED,2026-04-23,S08,Mexican companies listed separately from US blocked property.
+P34,C19,linked_by_ofac_to,CONFIRMED,2026-04-23,S08,Mexican companies listed separately from US blocked property.
+P34,C20,linked_by_ofac_to,CONFIRMED,2026-04-23,S08,Mexican companies listed separately from US blocked property.
+P36,C22,controls_per_treasury,CONFIRMED,2025-03-31,T06,Treasury attributes control.
+P36,F02,historically_served,CONFIRMED,2025-03-31,T06,Historical client attribution. No inference of continuing cooperation.
+P36,P31,historically_served_faction_of,CONFIRMED,2025-03-31,T06,Historical client attribution. No direct payment to this person inferred.
+P37,C23,linked_by_ofac_to,CONFIRMED,2025-03-31,S06,Separate corporate entries.
+P37,C24,linked_by_ofac_to,CONFIRMED,2025-03-31,S06,Separate corporate entries.
+P48,P37,recruiter_for_network_of,CONFIRMED,2025-03-31,T06,Treasury identifies the recruitment role.
+P42,F01,sentenced_in_related_case,CONFIRMED,2026-11-13,J11,DOJ sentence.
+P38,F01,financial_assistance_attributed_to,CONFIRMED,2024-07-01,T07,Treasury describes services. No link to the May 2026 address set inferred.
+P39,F01,financial_assistance_attributed_to,CONFIRMED,2024-07-01,T07,Treasury describes services. No link to the May 2026 address set inferred.
+P40,F01,financial_assistance_attributed_to,CONFIRMED,2024-07-01,T07,Treasury describes services. No link to the May 2026 address set inferred.
+P40,P39,directed_by_per_treasury,CONFIRMED,2024-07-01,T07,Treasury describes instructions within the financial network.
+P07,W01,listed_eth_identifier,CONFIRMED,2026-05-20,S04,"OFAC attribution on the action date, repeated in S07. No evidence of a transaction or present custody."
+P07,W02,listed_eth_identifier,CONFIRMED,2026-05-20,S04,"OFAC attribution on the action date, repeated in S07. No evidence of a transaction or present custody."
+P07,W03,listed_eth_identifier,CONFIRMED,2026-05-20,S04,"OFAC attribution on the action date, repeated in S07. No evidence of a transaction or present custody."
+P07,W04,listed_eth_identifier,CONFIRMED,2026-05-20,S04,"OFAC attribution on the action date, repeated in S07. No evidence of a transaction or present custody."
+P07,W05,listed_eth_identifier,CONFIRMED,2026-05-20,S04,"OFAC attribution on the action date, repeated in S07. No evidence of a transaction or present custody."
+P08,W06,listed_eth_identifier,CONFIRMED,2026-05-20,S04,"OFAC attribution on the action date, repeated in S07. No inference of cash-out or present custody."
+P14,C27,linked_by_ofac_to,CONFIRMED,2025-06-09,S01,Listed corporate link. No precise ownership stake inferred.
+P14,C28,linked_by_ofac_to,CONFIRMED,2025-06-09,S01,Listed corporate link. No precise ownership stake inferred.
+P14,C29,linked_by_ofac_to,CONFIRMED,2025-06-09,S01,Listed corporate link. No precise ownership stake inferred.
+P14,C30,linked_by_ofac_to,CONFIRMED,2025-06-09,S01,Listed corporate link. No precise ownership stake inferred.
+P14,C31,linked_by_ofac_to,CONFIRMED,2025-06-09,S01,Listed corporate link. No precise ownership stake inferred.
+P14,C32,linked_by_ofac_to,CONFIRMED,2025-06-09,S01,Listed corporate link. No precise ownership stake inferred.
+P14,C33,linked_by_ofac_to,CONFIRMED,2025-06-09,S01,Listed corporate link. No precise ownership stake inferred.
+C27,L01,listed_in,CONFIRMED,2025-06-09,S01,OFAC lists the municipality.
+C28,L01,listed_in,CONFIRMED,2025-06-09,S01,OFAC lists the municipality.
+C29,L01,listed_in,CONFIRMED,2025-06-09,S01,OFAC lists the municipality.
+C30,L01,listed_in,CONFIRMED,2025-06-09,S01,OFAC lists the municipality.
+C31,L01,listed_in,CONFIRMED,2025-06-09,S01,OFAC lists the municipality.
+C32,L01,listed_in,CONFIRMED,2025-06-09,S01,OFAC lists the municipality.
+C33,L01,listed_in,CONFIRMED,2025-06-09,S01,OFAC lists the municipality.
+P16,C34,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,OFAC names the same person across distinct businesses.
+P16,C35,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,OFAC names the same person across distinct businesses.
+P16,C36,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,OFAC names the same person across distinct businesses.
+P16,C37,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,OFAC names the same person across distinct businesses.
+P16,C38,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,OFAC names the same person across distinct businesses.
+P16,C39,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,OFAC names the same person across distinct businesses.
+P16,C40,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,OFAC names the same person across distinct businesses.
+P16,C41,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,OFAC names the same person across distinct businesses.
+P16,C42,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,OFAC names the same person across distinct businesses.
+P16,C43,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,OFAC names the same person across distinct businesses.
+P44,C44,linked_by_ofac_to,CONFIRMED,2025-09-18,S02,Separate transportation business in the same action.
+C34,L02,listed_in,CONFIRMED,2025-09-18,S02,Municipality in the OFAC entry.
+C36,L02,listed_in,CONFIRMED,2025-09-18,S02,Municipality in the OFAC entry.
+C37,L02,listed_in,CONFIRMED,2025-09-18,S02,Municipality in the OFAC entry.
+C39,L02,listed_in,CONFIRMED,2025-09-18,S02,Municipality in the OFAC entry.
+C41,L02,listed_in,CONFIRMED,2025-09-18,S02,Municipality in the OFAC entry.
+C44,L02,listed_in,CONFIRMED,2025-09-18,S02,Municipality in the OFAC entry.
+C35,L03,listed_in,CONFIRMED,2025-09-18,S02,Municipality in the OFAC entry.
+C38,L03,listed_in,CONFIRMED,2025-09-18,S02,Municipality in the OFAC entry.
+C40,L03,listed_in,CONFIRMED,2025-09-18,S02,Municipality in the OFAC entry.
+C42,L03,listed_in,CONFIRMED,2025-09-18,S02,Municipality in the OFAC entry.
+C43,L18,listed_in,CONFIRMED,2025-09-18,S02,"Use the filing location, not a city word in the business name."
+C18,L18,listed_in,CONFIRMED,2026-04-23,S08,OFAC lists a municipality. Co-location is not common ownership.
+C19,L18,listed_in,CONFIRMED,2026-04-23,S08,OFAC lists a municipality. Co-location is not common ownership.
+C20,L18,listed_in,CONFIRMED,2026-04-23,S08,OFAC lists a municipality. Co-location is not common ownership.
+P37,C45,linked_by_ofac_to,CONFIRMED,2025-03-31,S06,OFAC commercial link.
+P37,C46,linked_by_ofac_to,CONFIRMED,2025-03-31,S06,OFAC commercial link.
+P37,C47,linked_by_ofac_to,CONFIRMED,2025-03-31,S06,OFAC commercial link.
+P37,C48,linked_by_ofac_to,CONFIRMED,2025-03-31,S06,OFAC commercial link.
+P49,F01,allegedly_served_via_finance_network,CONFIRMED,2026-05-22,J09,Prosecutors allege the organization served both clients. No joint cartel operation or faction assignment inferred.
+P49,F07,allegedly_served_via_finance_network,CONFIRMED,2026-05-22,J09,Prosecutors allege the organization served both clients. No joint cartel operation or faction assignment inferred.
+P50,F01,allegedly_served_via_finance_network,CONFIRMED,2026-05-22,J09,Prosecutors allege the organization served both clients. No joint cartel operation or faction assignment inferred.
+P50,F07,allegedly_served_via_finance_network,CONFIRMED,2026-05-22,J09,Prosecutors allege the organization served both clients. No joint cartel operation or faction assignment inferred.

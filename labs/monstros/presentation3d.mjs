@@ -2,18 +2,67 @@ import * as THREE from './vendor/three.module.js';
 
 // Presentation has no write path into the fixed-step game state.
 export const LIGHTING = Object.freeze({
-  amber: {sky:'#526f87',horizon:'#cfb38b',fog:'#b8a284',sun:'#ffe0a2',power:4.1,exposure:1.02,sunPosition:[-55,60,-34]},
-  dusk: {sky:'#182a4f',horizon:'#d19479',fog:'#7c797b',sun:'#ffb079',power:3.8,exposure:1.17,sunPosition:[-75,23,-52]},
-  overcast: {sky:'#677681',horizon:'#c7c8bb',fog:'#a5aaa4',sun:'#e1eced',power:2.1,exposure:1.14,sunPosition:[-22,75,20]},
+  amber: {sky:'#453962',horizon:'#ffbd77',fog:'#ce8967',sun:'#ffcc85',power:4.55,exposure:1.05,sunPosition:[26,38,-88]},
+  dusk: {sky:'#101b46',horizon:'#f97966',fog:'#86647d',sun:'#ff9270',power:3.2,exposure:1.09,sunPosition:[25,26,-85]},
+  overcast: {sky:'#425b72',horizon:'#c2cdcf',fog:'#93a1a7',sun:'#e1eced',power:2.1,exposure:1.09,sunPosition:[-22,75,20]},
 });
 
 export function createSky(){
-  const material=new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,
-    uniforms:{zenith:{value:new THREE.Color(LIGHTING.amber.sky)},horizon:{value:new THREE.Color(LIGHTING.amber.horizon)}},
-    vertexShader:'varying vec3 vDirection; void main(){vDirection=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
-    fragmentShader:'varying vec3 vDirection;uniform vec3 zenith;uniform vec3 horizon;void main(){float h=clamp(normalize(vDirection).y*1.8,0.0,1.0);gl_FragColor=vec4(mix(horizon,zenith,pow(h,.55)),1.0);#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}'
-      .replace(';#include',';\n#include')});
-  const mesh=new THREE.Mesh(new THREE.SphereGeometry(240,32,16),material);mesh.position.set(50,0,30);mesh.renderOrder=-10;mesh.name='atmospheric-gradient-sky';return mesh;
+  // A tiled noise field gives the clouds three scales of detail at constant cost.
+  const values=new Uint8Array(128*128);
+  for(let i=0;i<values.length;i++){
+    const n=Math.sin(i*3.481)*6732;
+    values[i]=(n-Math.floor(n))*255;
+  }
+  const field=new THREE.DataTexture(values,128,128,THREE.RedFormat);
+  field.wrapS=field.wrapT=THREE.RepeatWrapping;
+  field.magFilter=field.minFilter=THREE.LinearFilter;
+  field.needsUpdate=true;
+  const material=new THREE.ShaderMaterial({
+    side:THREE.BackSide,depthWrite:false,
+    uniforms:{
+      zenith:{value:new THREE.Color(LIGHTING.amber.sky)},
+      horizon:{value:new THREE.Color(LIGHTING.amber.horizon)},
+      sunDir:{value:new THREE.Vector3(-.18,.22,-1).normalize()},
+      glow:{value:1},drift:{value:0},field:{value:field},
+    },
+    vertexShader:`
+      varying vec3 vDirection;
+      void main(){
+        vDirection=position;
+        gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);
+      }`,
+    fragmentShader:`
+      varying vec3 vDirection;
+      uniform vec3 zenith, horizon, sunDir;
+      uniform float glow, drift;
+      uniform sampler2D field;
+      void main(){
+        vec3 dir=normalize(vDirection);
+        float h=max(dir.y,0.0);
+        float align=dot(dir,sunDir);
+        float dist=length(dir-sunDir);
+        float sunset=glow*smoothstep(-.3,1.,align);
+        float fade=smoothstep(0.0,.5,h);
+        vec3 mid=mix(zenith,vec3(.82,.128,.064),sunset*.57);
+        vec3 sky=mix(horizon,mix(mid,zenith,fade),smoothstep(0.,.32,h));
+        vec2 uv=(dir.xz/(.18+h))*vec2(.055,.16)+vec2(drift,0.);
+        float n=texture2D(field,uv).r*.58
+               +texture2D(field,uv*2.72).r*.28
+               +texture2D(field,uv*7.01).r*.14;
+        float w=smoothstep(.012,.22,h)*(1.-smoothstep(.45,1.,h));
+        vec3 cloud=mix(zenith*.71,horizon*1.23,sunset*.83);
+        sky=mix(sky,cloud,w*smoothstep(.48,.75,n)*.66);
+        sky+=vec3(1.,.44,.14)*glow*(.7*exp(-dist*5.)+2.*exp(-dist*19.));
+        sky+=vec3(3.,2.4,1.6)*glow*(1.-smoothstep(.058,.061,dist));
+        gl_FragColor=vec4(sky,1.);
+        #include <tonemapping_fragment>
+        #include <colorspace_fragment>
+      }`,
+  });
+  const mesh=new THREE.Mesh(new THREE.SphereGeometry(240,32,16),material);
+  mesh.renderOrder=-10;mesh.name='atmospheric-gradient-sky';
+  return mesh;
 }
 
 export function createGarage(){

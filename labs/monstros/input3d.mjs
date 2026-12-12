@@ -11,12 +11,17 @@ export function createControls({canvas,root,isActive,onPause,onRestart,onFocusLo
     if(!event.repeat&&event.code==='KeyP'){event.preventDefault();onPause();}
     if(!event.repeat&&event.code==='KeyR'){event.preventDefault();onRestart();}
   }
+  canvas.addEventListener('pointerdown',event=>{
+    if(event.pointerType!=='mouse'||event.button!==0||!isActive()||root.dataset.phase!=='playing')return;
+    canvas.setPointerCapture(event.pointerId);touches.set(event.pointerId,'fire');
+  },options);
+  for(const type of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(type,event=>touches.delete(event.pointerId),options);
   function up(event){keys.delete(event.code);}
   window.addEventListener('keydown',down,options);window.addEventListener('keyup',up,options);
   window.addEventListener('blur',()=>{release();onFocusLoss();},options);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)release();},options);
   for(const button of root.querySelectorAll('[data-drive]')){
-    button.addEventListener('pointerdown',event=>{if(!isActive())return;event.preventDefault();button.setPointerCapture(event.pointerId);touches.set(event.pointerId,button.dataset.drive);button.classList.add('held');},options);
+    button.addEventListener('pointerdown',event=>{if(!isActive()||event.button!==0)return;event.preventDefault();button.setPointerCapture(event.pointerId);touches.set(event.pointerId,button.dataset.drive);button.classList.add('held');},options);
     const end=event=>{touches.delete(event.pointerId);if(![...touches.values()].includes(button.dataset.drive))button.classList.remove('held');};
     button.addEventListener('pointerup',end,options);button.addEventListener('pointercancel',end,options);button.addEventListener('lostpointercapture',end,options);
     button.addEventListener('contextmenu',event=>event.preventDefault(),options);

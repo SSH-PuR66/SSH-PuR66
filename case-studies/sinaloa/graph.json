@@ -1,0 +1,2865 @@
+{
+  "as_of": "2026-12-12",
+  "scope": "Selected public records, including dated allegations. No inference of continuing role. ShellCompany is a corporate category only.",
+  "nodes": [
+    {
+      "id": "C01",
+      "name": "Business · C01",
+      "type": "ShellCompany",
+      "status": "Construction · Mazatlán",
+      "source_ref": "S01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C02",
+      "name": "Business · C02",
+      "type": "ShellCompany",
+      "status": "Construction · Mazatlán",
+      "source_ref": "S01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C03",
+      "name": "Business · C03",
+      "type": "ShellCompany",
+      "status": "Tour operator · Mazatlán",
+      "source_ref": "S01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C04",
+      "name": "Business · C04",
+      "type": "ShellCompany",
+      "status": "Restaurant · Playas de Rosarito",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C05",
+      "name": "Business · C05",
+      "type": "ShellCompany",
+      "status": "Restaurant · Playas de Rosarito",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C06",
+      "name": "Business · C06",
+      "type": "ShellCompany",
+      "status": "Real estate · Tijuana",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C07",
+      "name": "Business · C07",
+      "type": "ShellCompany",
+      "status": "Real estate · Tijuana",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C08",
+      "name": "Business · C08",
+      "type": "ShellCompany",
+      "status": "Machinery · Tijuana",
+      "source_ref": "S03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C09",
+      "name": "Business · C09",
+      "type": "ShellCompany",
+      "status": "Agriculture · Tijuana",
+      "source_ref": "S03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C10",
+      "name": "Business · C10",
+      "type": "ShellCompany",
+      "status": "Textiles · Tijuana",
+      "source_ref": "S03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C11",
+      "name": "Business · C11",
+      "type": "ShellCompany",
+      "status": "Fuel retail · Tijuana",
+      "source_ref": "S03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C12",
+      "name": "Business · C12",
+      "type": "ShellCompany",
+      "status": "Currency exchange · Tijuana",
+      "source_ref": "S03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C13",
+      "name": "Business · C13",
+      "type": "ShellCompany",
+      "status": "Currency exchange · Mexicali",
+      "source_ref": "S03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C14",
+      "name": "Business · C14",
+      "type": "ShellCompany",
+      "status": "Transportation support · Culiacán",
+      "source_ref": "S03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C15",
+      "name": "Business · C15",
+      "type": "ShellCompany",
+      "status": "Commercial entity, founded in 2021",
+      "source_ref": "S05",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C16",
+      "name": "Business · C16",
+      "type": "ShellCompany",
+      "status": "Commercial entity, founded in 2021",
+      "source_ref": "S05",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C17",
+      "name": "Business · C17",
+      "type": "ShellCompany",
+      "status": "Health services",
+      "source_ref": "S05",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C18",
+      "name": "Business · C18",
+      "type": "ShellCompany",
+      "status": "Mexican company named in April action",
+      "source_ref": "S08",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C19",
+      "name": "Business · C19",
+      "type": "ShellCompany",
+      "status": "Mexican company named in April action",
+      "source_ref": "S08",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C20",
+      "name": "Business · C20",
+      "type": "ShellCompany",
+      "status": "Mexican company named in April action",
+      "source_ref": "S08",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C22",
+      "name": "Business · C22",
+      "type": "ShellCompany",
+      "status": "Company listed in Culiacán",
+      "source_ref": "S06",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C23",
+      "name": "Business · C23",
+      "type": "ShellCompany",
+      "status": "Company listed in Naucalpan de Juárez",
+      "source_ref": "S06",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C24",
+      "name": "Business · C24",
+      "type": "ShellCompany",
+      "status": "Company listed in Naucalpan de Juárez",
+      "source_ref": "S06",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C25",
+      "name": "Business · C25",
+      "type": "ShellCompany",
+      "status": "Private security business",
+      "source_ref": "T04",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C26",
+      "name": "Business · C26",
+      "type": "ShellCompany",
+      "status": "Listed business in Chihuahua",
+      "source_ref": "S04",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C27",
+      "name": "Business · C27",
+      "type": "ShellCompany",
+      "status": "Construction",
+      "source_ref": "S01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C28",
+      "name": "Business · C28",
+      "type": "ShellCompany",
+      "status": "Business named by OFAC",
+      "source_ref": "S01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C29",
+      "name": "Business · C29",
+      "type": "ShellCompany",
+      "status": "Tour operator",
+      "source_ref": "S01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C30",
+      "name": "Business · C30",
+      "type": "ShellCompany",
+      "status": "Wholesale",
+      "source_ref": "S01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C31",
+      "name": "Business · C31",
+      "type": "ShellCompany",
+      "status": "Holding company",
+      "source_ref": "S01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C32",
+      "name": "Business · C32",
+      "type": "ShellCompany",
+      "status": "Advertising",
+      "source_ref": "S01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C33",
+      "name": "Business · C33",
+      "type": "ShellCompany",
+      "status": "Beauty services per OFAC",
+      "source_ref": "S01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C34",
+      "name": "Business · C34",
+      "type": "ShellCompany",
+      "status": "Recreation",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C35",
+      "name": "Business · C35",
+      "type": "ShellCompany",
+      "status": "Business named by OFAC",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C36",
+      "name": "Business · C36",
+      "type": "ShellCompany",
+      "status": "Restaurant",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C37",
+      "name": "Business · C37",
+      "type": "ShellCompany",
+      "status": "Restaurant",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C38",
+      "name": "Business · C38",
+      "type": "ShellCompany",
+      "status": "Restaurant",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C39",
+      "name": "Business · C39",
+      "type": "ShellCompany",
+      "status": "Restaurant",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C40",
+      "name": "Business · C40",
+      "type": "ShellCompany",
+      "status": "Restaurant",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C41",
+      "name": "Business · C41",
+      "type": "ShellCompany",
+      "status": "Restaurant",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C42",
+      "name": "Business · C42",
+      "type": "ShellCompany",
+      "status": "Restaurant",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C43",
+      "name": "Business · C43",
+      "type": "ShellCompany",
+      "status": "Restaurant · Guadalajara",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C44",
+      "name": "Business · C44",
+      "type": "ShellCompany",
+      "status": "Transportation support",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C45",
+      "name": "Business · C45",
+      "type": "ShellCompany",
+      "status": "Advertising",
+      "source_ref": "S06",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C46",
+      "name": "Business · C46",
+      "type": "ShellCompany",
+      "status": "Trade",
+      "source_ref": "S06",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C47",
+      "name": "Business · C47",
+      "type": "ShellCompany",
+      "status": "Recreation",
+      "source_ref": "S06",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "C48",
+      "name": "Business · C48",
+      "type": "ShellCompany",
+      "status": "Trade",
+      "source_ref": "S06",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "F01",
+      "name": "Sinaloa Cartel",
+      "type": "Faction",
+      "status": "Umbrella label in US records",
+      "source_ref": "T01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "F02",
+      "name": "Los Chapitos",
+      "type": "Faction",
+      "status": "Faction designated in June 2025",
+      "source_ref": "T01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "F03",
+      "name": "Los Mayos",
+      "type": "Faction",
+      "status": "Faction designated in September 2025",
+      "source_ref": "S02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "F04",
+      "name": "Los Rusos",
+      "type": "Faction",
+      "status": "Treasury describes a Los Mayos subfaction",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "F05",
+      "name": "FECH",
+      "type": "Faction",
+      "status": "Historical affiliation alleged in count 1",
+      "source_ref": "J04",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "F06",
+      "name": "Guasave group",
+      "type": "Faction",
+      "status": "Analyst description of an alliance, no proven succession",
+      "source_ref": "R01",
+      "aliases": [],
+      "confidence": "MODERATE"
+    },
+    {
+      "id": "F07",
+      "name": "Cártel de Jalisco Nueva Generación",
+      "type": "Faction",
+      "status": "Other alleged client in a shared-provider case",
+      "source_ref": "J09",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "L01",
+      "name": "Mazatlán · Sinaloa",
+      "type": "Location",
+      "status": "Municipality",
+      "source_ref": "T01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "L02",
+      "name": "Playas de Rosarito · Baja California",
+      "type": "Location",
+      "status": "Municipality",
+      "source_ref": "T02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "L03",
+      "name": "Tijuana · Baja California",
+      "type": "Location",
+      "status": "Municipality",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "L04",
+      "name": "Mexicali · Baja California",
+      "type": "Location",
+      "status": "Municipality",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "L05",
+      "name": "Guasave · Sinaloa",
+      "type": "Location",
+      "status": "Arrest location",
+      "source_ref": "J05",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "L06",
+      "name": "Ahome · Sinaloa",
+      "type": "Location",
+      "status": "Historical area of alleged activity",
+      "source_ref": "J15",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "L07",
+      "name": "Culiacán · Sinaloa",
+      "type": "Location",
+      "status": "Listed business location",
+      "source_ref": "S03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "L18",
+      "name": "Guadalajara · Jalisco",
+      "type": "Location",
+      "status": "Municipality",
+      "source_ref": "S08",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P01",
+      "name": "Archivaldo Iván Guzmán Salazar",
+      "type": "Person",
+      "status": "Chapitos leadership attribution",
+      "source_ref": "T01",
+      "aliases": [
+        "Iván Archivaldo Guzmán Salazar"
+      ],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P02",
+      "name": "Jesús Alfredo Guzmán Salazar",
+      "type": "Person",
+      "status": "Chapitos leadership attribution",
+      "source_ref": "T01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P03",
+      "name": "Ismael Zambada Sicairos",
+      "type": "Person",
+      "status": "Los Mayos leadership attribution",
+      "source_ref": "T03",
+      "aliases": [
+        "Mayito Flaco"
+      ],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P04",
+      "name": "Juan José Ponce Félix",
+      "type": "Person",
+      "status": "Los Rusos leadership attribution",
+      "source_ref": "T03",
+      "aliases": [
+        "El Ruso",
+        "Jesús Alexandro Sánchez Félix"
+      ],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P05",
+      "name": "Regional leader · P05",
+      "type": "Person",
+      "status": "Regional leadership attribution",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P06",
+      "name": "Regional leader · P06",
+      "type": "Person",
+      "status": "Regional leadership attribution",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P07",
+      "name": "Finance lead · P07",
+      "type": "Person",
+      "status": "Treasury identifies a senior finance role",
+      "source_ref": "T04",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P08",
+      "name": "Financial associate · P08",
+      "type": "Person",
+      "status": "Treasury identifies an associate",
+      "source_ref": "T04",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P09",
+      "name": "Broker · P09",
+      "type": "Person",
+      "status": "Treasury identifies a broker",
+      "source_ref": "T04",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P10",
+      "name": "Adviser · P10",
+      "type": "Person",
+      "status": "Treasury identifies an adviser",
+      "source_ref": "T04",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P11",
+      "name": "Nominee · P11",
+      "type": "Person",
+      "status": "Treasury identifies a nominal role",
+      "source_ref": "T04",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P12",
+      "name": "Nominee · P12",
+      "type": "Person",
+      "status": "Treasury identifies a nominal role",
+      "source_ref": "T04",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P13",
+      "name": "Individual · P13",
+      "type": "Person",
+      "status": "Mazatlán role attributed in June 2025",
+      "source_ref": "T01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P14",
+      "name": "Financial operator · P14",
+      "type": "Person",
+      "status": "Finance role attributed in June 2025",
+      "source_ref": "S01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P15",
+      "name": "Nominee · P15",
+      "type": "Person",
+      "status": "Treasury identifies a nominal role",
+      "source_ref": "T01",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P16",
+      "name": "Regional financier · P16",
+      "type": "Person",
+      "status": "Treasury identifies a regional finance role",
+      "source_ref": "T02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P17",
+      "name": "Individual · P17",
+      "type": "Person",
+      "status": "Treasury identifies a regional role",
+      "source_ref": "T02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P18",
+      "name": "Individual · P18",
+      "type": "Person",
+      "status": "Treasury identifies a regional role",
+      "source_ref": "T02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P19",
+      "name": "Business partner · P19",
+      "type": "Person",
+      "status": "Treasury identifies a business partner",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P20",
+      "name": "Exchange operator · P20",
+      "type": "Person",
+      "status": "Treasury identifies an exchange operator",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P21",
+      "name": "Regional lieutenant · P21",
+      "type": "Person",
+      "status": "Treasury attributes a regional role",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P22",
+      "name": "Individual · P22",
+      "type": "Person",
+      "status": "Treasury attributes a regional role",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P23",
+      "name": "Individual · P23",
+      "type": "Person",
+      "status": "Treasury attributes a regional role",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P24",
+      "name": "Company owner · P24",
+      "type": "Person",
+      "status": "Treasury attributes corporate control",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P25",
+      "name": "Adviser · P25",
+      "type": "Person",
+      "status": "Treasury describes an adviser",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P26",
+      "name": "Individual · P26",
+      "type": "Person",
+      "status": "Treasury describes a security role",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P27",
+      "name": "Individual · P27",
+      "type": "Person",
+      "status": "Treasury identifies an associate",
+      "source_ref": "T03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P28",
+      "name": "Individual · P28",
+      "type": "Person",
+      "status": "Arrest reported in November 2026, charges pending at announcement",
+      "source_ref": "J05",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P29",
+      "name": "Individual · P29",
+      "type": "Person",
+      "status": "Arrest reported in November 2026",
+      "source_ref": "J05",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P30",
+      "name": "Historical defendant · P30",
+      "type": "Person",
+      "status": "Historical defendant. Leadership record closed for this study.",
+      "source_ref": "J04",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P31",
+      "name": "Ismael Zambada García",
+      "type": "Person",
+      "status": "Life sentence announced in July 2026",
+      "source_ref": "J01",
+      "aliases": [
+        "El Mayo"
+      ],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P32",
+      "name": "Individual · P32",
+      "type": "Person",
+      "status": "Guilty plea announced in July 2025",
+      "source_ref": "J02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P33",
+      "name": "Individual · P33",
+      "type": "Person",
+      "status": "Guilty plea entered in December 2025",
+      "source_ref": "J03",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P34",
+      "name": "Importer · P34",
+      "type": "Person",
+      "status": "Treasury describes an importer, faction unresolved",
+      "source_ref": "T08",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P35",
+      "name": "Co-owner · P35",
+      "type": "Person",
+      "status": "Treasury identifies a co-owner",
+      "source_ref": "T05",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P36",
+      "name": "Historical intermediary · P36",
+      "type": "Person",
+      "status": "Historical service provider per Treasury",
+      "source_ref": "T06",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P37",
+      "name": "Financial operator · P37",
+      "type": "Person",
+      "status": "Corporate links identified by Treasury",
+      "source_ref": "T06",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P38",
+      "name": "Individual · P38",
+      "type": "Person",
+      "status": "Treasury attributes a financial role",
+      "source_ref": "T07",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P39",
+      "name": "Individual · P39",
+      "type": "Person",
+      "status": "Treasury identifies a financial link",
+      "source_ref": "T07",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P40",
+      "name": "Individual · P40",
+      "type": "Person",
+      "status": "Treasury identifies a financial link",
+      "source_ref": "T07",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P41",
+      "name": "Individual · P41",
+      "type": "Person",
+      "status": "Treasury identifies a corporate link",
+      "source_ref": "T05",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P42",
+      "name": "Individual · P42",
+      "type": "Person",
+      "status": "Sentence announced in November 2026",
+      "source_ref": "J11",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P43",
+      "name": "Individual · P43",
+      "type": "Person",
+      "status": "Historical finance role, deceased per Treasury",
+      "source_ref": "T04",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P44",
+      "name": "Individual · P44",
+      "type": "Person",
+      "status": "Treasury attributes a local role",
+      "source_ref": "T02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P45",
+      "name": "Former official · P45",
+      "type": "Person",
+      "status": "Former mayor, Treasury attribution",
+      "source_ref": "T02",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P46",
+      "name": "Nominee · P46",
+      "type": "Person",
+      "status": "Treasury describes a nominee",
+      "source_ref": "T05",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P47",
+      "name": "Individual · P47",
+      "type": "Person",
+      "status": "Treasury describes a commercial role",
+      "source_ref": "T05",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P48",
+      "name": "Individual · P48",
+      "type": "Person",
+      "status": "Treasury identifies a recruiter",
+      "source_ref": "T06",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P49",
+      "name": "Individual · P49",
+      "type": "Person",
+      "status": "Defendant in a May 2026 prosecution, allegation only",
+      "source_ref": "J09",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "P50",
+      "name": "Individual · P50",
+      "type": "Person",
+      "status": "Defendant in a May 2026 prosecution, allegation only",
+      "source_ref": "J09",
+      "aliases": [],
+      "confidence": "CONFIRMED"
+    },
+    {
+      "id": "W01",
+      "name": "ETH identifier · W01",
+      "type": "Wallet",
+      "status": "ETH identifier in OFAC notice dated 20 May 2026. No current custody inferred.",
+      "source_ref": "S04",
+      "aliases": [],
+      "confidence": "CONFIRMED",
+      "network": "Ethereum",
+      "review": "official_record"
+    },
+    {
+      "id": "W02",
+      "name": "ETH identifier · W02",
+      "type": "Wallet",
+      "status": "ETH identifier in OFAC notice dated 20 May 2026. No current custody inferred.",
+      "source_ref": "S04",
+      "aliases": [],
+      "confidence": "CONFIRMED",
+      "network": "Ethereum",
+      "review": "attribution_conflict"
+    },
+    {
+      "id": "W03",
+      "name": "ETH identifier · W03",
+      "type": "Wallet",
+      "status": "ETH identifier in OFAC notice dated 20 May 2026. No current custody inferred.",
+      "source_ref": "S04",
+      "aliases": [],
+      "confidence": "CONFIRMED",
+      "network": "Ethereum",
+      "review": "official_record"
+    },
+    {
+      "id": "W04",
+      "name": "ETH identifier · W04",
+      "type": "Wallet",
+      "status": "ETH identifier in OFAC notice dated 20 May 2026. No current custody inferred.",
+      "source_ref": "S04",
+      "aliases": [],
+      "confidence": "CONFIRMED",
+      "network": "Ethereum",
+      "review": "official_record"
+    },
+    {
+      "id": "W05",
+      "name": "ETH identifier · W05",
+      "type": "Wallet",
+      "status": "ETH identifier in OFAC notice dated 20 May 2026. No current custody inferred.",
+      "source_ref": "S04",
+      "aliases": [],
+      "confidence": "CONFIRMED",
+      "network": "Ethereum",
+      "review": "official_record"
+    },
+    {
+      "id": "W06",
+      "name": "ETH identifier · W06",
+      "type": "Wallet",
+      "status": "ETH identifier in OFAC notice dated 20 May 2026. No current custody inferred.",
+      "source_ref": "S04",
+      "aliases": [],
+      "confidence": "CONFIRMED",
+      "network": "Ethereum",
+      "review": "attribution_conflict"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "F02",
+      "target_id": "F01",
+      "relationship": "faction_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "T01",
+      "basis": "Treasury identifies the faction within the umbrella organization."
+    },
+    {
+      "source_id": "F03",
+      "target_id": "F01",
+      "relationship": "faction_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury designates the faction and distinguishes its rival."
+    },
+    {
+      "source_id": "F02",
+      "target_id": "F03",
+      "relationship": "in_conflict_with",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury reports factional conflict. The direction of this label has no military significance."
+    },
+    {
+      "source_id": "P01",
+      "target_id": "F02",
+      "relationship": "named_as_leader_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "T01",
+      "basis": "Leadership attribution at the date of the sanctions action."
+    },
+    {
+      "source_id": "P02",
+      "target_id": "F02",
+      "relationship": "named_as_leader_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "T01",
+      "basis": "Leadership attribution at the date of the sanctions action."
+    },
+    {
+      "source_id": "P32",
+      "target_id": "F02",
+      "relationship": "historically_associated_with",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-02-26",
+      "source_ref": "J04",
+      "basis": "Historical membership alleged in count 1."
+    },
+    {
+      "source_id": "P33",
+      "target_id": "F02",
+      "relationship": "historically_associated_with",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-02-26",
+      "source_ref": "J04",
+      "basis": "Historical membership alleged in count 1."
+    },
+    {
+      "source_id": "P32",
+      "target_id": "F01",
+      "relationship": "entered_plea_in_cartel_case",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-07-11",
+      "source_ref": "J02",
+      "basis": "DOJ reports a guilty plea. This edge describes adjudication only."
+    },
+    {
+      "source_id": "P33",
+      "target_id": "F01",
+      "relationship": "entered_plea_in_cartel_case",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-12-02",
+      "source_ref": "J03",
+      "basis": "Plea on 1 December, announced on 2 December."
+    },
+    {
+      "source_id": "P31",
+      "target_id": "F01",
+      "relationship": "sentenced_as_cofounder_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-07-20",
+      "source_ref": "J01",
+      "basis": "DOJ reports a life sentence."
+    },
+    {
+      "source_id": "P03",
+      "target_id": "F03",
+      "relationship": "named_as_leader_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury attributes faction leadership."
+    },
+    {
+      "source_id": "P25",
+      "target_id": "P03",
+      "relationship": "adviser_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury identifies a trusted adviser."
+    },
+    {
+      "source_id": "P26",
+      "target_id": "F03",
+      "relationship": "security_lead_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury identifies the role at publication."
+    },
+    {
+      "source_id": "P27",
+      "target_id": "P03",
+      "relationship": "associated_with",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury describes a close association."
+    },
+    {
+      "source_id": "P04",
+      "target_id": "F04",
+      "relationship": "leads_per_treasury",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury identifies the commander."
+    },
+    {
+      "source_id": "F04",
+      "target_id": "F03",
+      "relationship": "subfaction_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury explicitly identifies the subfaction."
+    },
+    {
+      "source_id": "F04",
+      "target_id": "L04",
+      "relationship": "attributed_area",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Attributed geographic presence. No boundary or current control implied."
+    },
+    {
+      "source_id": "P05",
+      "target_id": "F03",
+      "relationship": "regional_leader_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury attributes regional leadership."
+    },
+    {
+      "source_id": "P06",
+      "target_id": "F03",
+      "relationship": "regional_leader_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury attributes regional leadership."
+    },
+    {
+      "source_id": "P05",
+      "target_id": "L03",
+      "relationship": "plaza_role_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury identifies joint regional leadership."
+    },
+    {
+      "source_id": "P06",
+      "target_id": "L03",
+      "relationship": "plaza_role_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury identifies joint regional leadership."
+    },
+    {
+      "source_id": "P06",
+      "target_id": "L02",
+      "relationship": "attributed_area",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury describes a regional role through associates."
+    },
+    {
+      "source_id": "P17",
+      "target_id": "P06",
+      "relationship": "regional_associate_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury identifies local associates."
+    },
+    {
+      "source_id": "P18",
+      "target_id": "P06",
+      "relationship": "regional_associate_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury identifies local associates."
+    },
+    {
+      "source_id": "P17",
+      "target_id": "P16",
+      "relationship": "works_with",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury describes collaboration in the municipality."
+    },
+    {
+      "source_id": "P18",
+      "target_id": "P16",
+      "relationship": "works_with",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury describes collaboration in the municipality."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "P04",
+      "relationship": "provided_financial_services_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury attributes services. No specific transaction or account assigned."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "P05",
+      "relationship": "provided_financial_services_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury attributes services. No specific transaction or account assigned."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "P06",
+      "relationship": "provided_financial_services_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury attributes services. No specific transaction or account assigned."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "P05",
+      "relationship": "extortion_collection_attributed_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury attributes joint collections. No amount given."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "P06",
+      "relationship": "extortion_collection_attributed_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury attributes joint collections. No amount given."
+    },
+    {
+      "source_id": "P44",
+      "target_id": "P05",
+      "relationship": "extortion_collection_attributed_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury attributes joint collections. No amount given."
+    },
+    {
+      "source_id": "P44",
+      "target_id": "P06",
+      "relationship": "extortion_collection_attributed_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury attributes joint collections. No amount given."
+    },
+    {
+      "source_id": "P45",
+      "target_id": "P05",
+      "relationship": "extortion_collection_attributed_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury attributes joint collections. No amount given."
+    },
+    {
+      "source_id": "P45",
+      "target_id": "P06",
+      "relationship": "extortion_collection_attributed_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Treasury attributes joint collections. No amount given."
+    },
+    {
+      "source_id": "P45",
+      "target_id": "L02",
+      "relationship": "former_mayor_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "T02",
+      "basis": "Historical public office."
+    },
+    {
+      "source_id": "P21",
+      "target_id": "P06",
+      "relationship": "lieutenant_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury names the regional support group."
+    },
+    {
+      "source_id": "P22",
+      "target_id": "P06",
+      "relationship": "lieutenant_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury names the regional support group."
+    },
+    {
+      "source_id": "P23",
+      "target_id": "P06",
+      "relationship": "lieutenant_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury names the regional support group."
+    },
+    {
+      "source_id": "P21",
+      "target_id": "P05",
+      "relationship": "lieutenant_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Same Treasury account of the two regional leaders."
+    },
+    {
+      "source_id": "P22",
+      "target_id": "P05",
+      "relationship": "lieutenant_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Same Treasury account of the two regional leaders."
+    },
+    {
+      "source_id": "P23",
+      "target_id": "P05",
+      "relationship": "lieutenant_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Same Treasury account of the two regional leaders."
+    },
+    {
+      "source_id": "P20",
+      "target_id": "P21",
+      "relationship": "exchange_services_attributed_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury describes a value transfer arrangement. No specific foreign counterparty supplied here."
+    },
+    {
+      "source_id": "P20",
+      "target_id": "P06",
+      "relationship": "exchange_services_attributed_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury describes a value transfer arrangement. No specific foreign counterparty supplied here."
+    },
+    {
+      "source_id": "P20",
+      "target_id": "C12",
+      "relationship": "operates_per_treasury",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury identifies an exchange business."
+    },
+    {
+      "source_id": "P13",
+      "target_id": "F02",
+      "relationship": "regional_leader_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "T01",
+      "basis": "Treasury attribution from June 2025."
+    },
+    {
+      "source_id": "P13",
+      "target_id": "L01",
+      "relationship": "plaza_role_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "T01",
+      "basis": "Treasury describes a city role at publication."
+    },
+    {
+      "source_id": "P14",
+      "target_id": "P13",
+      "relationship": "financed_per_treasury",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "T01",
+      "basis": "Treasury describes financing at publication."
+    },
+    {
+      "source_id": "P15",
+      "target_id": "P14",
+      "relationship": "nominee_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "T01",
+      "basis": "No assignment to an individual company inferred."
+    },
+    {
+      "source_id": "P28",
+      "target_id": "L05",
+      "relationship": "arrested_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-11-21",
+      "source_ref": "J05",
+      "basis": "DOJ reports arrests on 20 November 2026. Charges are allegations."
+    },
+    {
+      "source_id": "P29",
+      "target_id": "L05",
+      "relationship": "arrested_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-11-21",
+      "source_ref": "J05",
+      "basis": "DOJ reports arrests on 20 November 2026. Charges are allegations."
+    },
+    {
+      "source_id": "P28",
+      "target_id": "F01",
+      "relationship": "alleged_leader_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-11-21",
+      "source_ref": "J05",
+      "basis": "Alleged leadership in the arrest announcement."
+    },
+    {
+      "source_id": "P28",
+      "target_id": "F06",
+      "relationship": "reported_historical_leader_of",
+      "confidence": "MODERATE",
+      "date_observed": "2026-11-22",
+      "source_ref": "R01",
+      "basis": "Named analyst in regional reporting. No successor assumed."
+    },
+    {
+      "source_id": "F06",
+      "target_id": "F03",
+      "relationship": "reported_ally_of",
+      "confidence": "MODERATE",
+      "date_observed": "2026-11-22",
+      "source_ref": "R01",
+      "basis": "Single analyst assessment. Alliance does not establish subordination."
+    },
+    {
+      "source_id": "P30",
+      "target_id": "L06",
+      "relationship": "former_plaza_role_alleged_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-03-03",
+      "source_ref": "J15",
+      "basis": "Historical role alleged in the indictment announcement."
+    },
+    {
+      "source_id": "P30",
+      "target_id": "F05",
+      "relationship": "alleged_former_leader_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-02-26",
+      "source_ref": "J04",
+      "basis": "Historical leadership allegation in count 1."
+    },
+    {
+      "source_id": "F05",
+      "target_id": "F02",
+      "relationship": "historically_supported_as_alleged",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-02-26",
+      "source_ref": "J04",
+      "basis": "Count 1 describes earlier Guzmán faction ties. No enduring exclusive affiliation inferred."
+    },
+    {
+      "source_id": "P28",
+      "target_id": "F05",
+      "relationship": "alleged_joint_deployment_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-02-26",
+      "source_ref": "J04",
+      "basis": "Count 1 paragraph 6 alleges service to multiple factions from roughly May 2025 through at least January 2026."
+    },
+    {
+      "source_id": "P30",
+      "target_id": "F05",
+      "relationship": "alleged_joint_deployment_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-02-26",
+      "source_ref": "J04",
+      "basis": "Historical leadership allegation in count 1."
+    },
+    {
+      "source_id": "P30",
+      "target_id": "F02",
+      "relationship": "historical_membership_alleged",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-02-26",
+      "source_ref": "J04",
+      "basis": "Count 1 dates the association to approximately 2017 through May 2025."
+    },
+    {
+      "source_id": "P07",
+      "target_id": "F02",
+      "relationship": "principal_launderer_per_treasury",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "T04",
+      "basis": "A succession described by Treasury in May 2026."
+    },
+    {
+      "source_id": "P07",
+      "target_id": "P43",
+      "relationship": "succeeded_in_finance_role",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "T04",
+      "basis": "Treasury specifically describes replacement in this function."
+    },
+    {
+      "source_id": "P08",
+      "target_id": "P07",
+      "relationship": "associate_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "T04",
+      "basis": "Treasury describes an association."
+    },
+    {
+      "source_id": "P09",
+      "target_id": "P07",
+      "relationship": "broker_for_network_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "T04",
+      "basis": "Treasury identifies a principal broker."
+    },
+    {
+      "source_id": "P10",
+      "target_id": "P07",
+      "relationship": "adviser_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "T04",
+      "basis": "Treasury describes advisory and collection functions."
+    },
+    {
+      "source_id": "P11",
+      "target_id": "P10",
+      "relationship": "nominee_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "T04",
+      "basis": "Treasury identifies two nominees without a one-to-one assignment here."
+    },
+    {
+      "source_id": "P12",
+      "target_id": "P10",
+      "relationship": "nominee_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "T04",
+      "basis": "Treasury identifies two nominees without a one-to-one assignment here."
+    },
+    {
+      "source_id": "P10",
+      "target_id": "C25",
+      "relationship": "indirect_control_per_treasury",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "T04",
+      "basis": "Treasury describes indirect control through nominees."
+    },
+    {
+      "source_id": "P10",
+      "target_id": "C26",
+      "relationship": "indirect_control_per_treasury",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "T04",
+      "basis": "Treasury describes indirect control through nominees."
+    },
+    {
+      "source_id": "P14",
+      "target_id": "C01",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "Listed corporate link. Ownership percentage unspecified."
+    },
+    {
+      "source_id": "P14",
+      "target_id": "C02",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "Listed corporate link. Ownership percentage unspecified."
+    },
+    {
+      "source_id": "P14",
+      "target_id": "C03",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "Listed corporate link. Ownership percentage unspecified."
+    },
+    {
+      "source_id": "C01",
+      "target_id": "L01",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "OFAC business location, municipality only."
+    },
+    {
+      "source_id": "C02",
+      "target_id": "L01",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "OFAC business location, municipality only."
+    },
+    {
+      "source_id": "C03",
+      "target_id": "L01",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "OFAC business location, municipality only."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C04",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Distinct companies linked to a common person."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C05",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Distinct companies linked to a common person."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C06",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Distinct companies linked to a common person."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C07",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Distinct companies linked to a common person."
+    },
+    {
+      "source_id": "C04",
+      "target_id": "L02",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC business location, municipality only."
+    },
+    {
+      "source_id": "C05",
+      "target_id": "L02",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC business location, municipality only."
+    },
+    {
+      "source_id": "C06",
+      "target_id": "L03",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC business location, municipality only."
+    },
+    {
+      "source_id": "C07",
+      "target_id": "L03",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC business location, municipality only."
+    },
+    {
+      "source_id": "P19",
+      "target_id": "P16",
+      "relationship": "business_partner_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury explicitly describes the partnership."
+    },
+    {
+      "source_id": "P19",
+      "target_id": "C08",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "S03",
+      "basis": "Listing identifies a link. No ownership percentage inferred."
+    },
+    {
+      "source_id": "P19",
+      "target_id": "C09",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "S03",
+      "basis": "Listing identifies a link. No ownership percentage inferred."
+    },
+    {
+      "source_id": "P19",
+      "target_id": "C10",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "S03",
+      "basis": "Listing identifies a link. No ownership percentage inferred."
+    },
+    {
+      "source_id": "P19",
+      "target_id": "C11",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "S03",
+      "basis": "Listing identifies a link. No ownership percentage inferred."
+    },
+    {
+      "source_id": "C08",
+      "target_id": "L03",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "S03",
+      "basis": "OFAC business location, municipality only."
+    },
+    {
+      "source_id": "C09",
+      "target_id": "L03",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "S03",
+      "basis": "OFAC business location, municipality only."
+    },
+    {
+      "source_id": "C10",
+      "target_id": "L03",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "S03",
+      "basis": "OFAC business location, municipality only."
+    },
+    {
+      "source_id": "C11",
+      "target_id": "L03",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "S03",
+      "basis": "OFAC business location, municipality only."
+    },
+    {
+      "source_id": "C12",
+      "target_id": "L03",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "S03",
+      "basis": "OFAC business location, municipality only."
+    },
+    {
+      "source_id": "P24",
+      "target_id": "F01",
+      "relationship": "attributed_role_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury describes a senior cartel role without assigning a faction here."
+    },
+    {
+      "source_id": "P24",
+      "target_id": "C13",
+      "relationship": "owner_per_treasury",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury explicitly attributes ownership."
+    },
+    {
+      "source_id": "P24",
+      "target_id": "C14",
+      "relationship": "owner_per_treasury",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "T03",
+      "basis": "Treasury explicitly attributes ownership."
+    },
+    {
+      "source_id": "C13",
+      "target_id": "L04",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "S03",
+      "basis": "Exchange location in OFAC entry."
+    },
+    {
+      "source_id": "C14",
+      "target_id": "L07",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-09-29",
+      "source_ref": "S03",
+      "basis": "Transport company location in OFAC entry."
+    },
+    {
+      "source_id": "P35",
+      "target_id": "C15",
+      "relationship": "co_owner_per_treasury",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-10-06",
+      "source_ref": "T05",
+      "basis": "Treasury describes retained structures after the earlier action."
+    },
+    {
+      "source_id": "P35",
+      "target_id": "C16",
+      "relationship": "co_owner_per_treasury",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-10-06",
+      "source_ref": "T05",
+      "basis": "Treasury describes retained structures after the earlier action."
+    },
+    {
+      "source_id": "P35",
+      "target_id": "F02",
+      "relationship": "worked_for_per_treasury",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-10-06",
+      "source_ref": "T05",
+      "basis": "Treasury account of historical activity."
+    },
+    {
+      "source_id": "P41",
+      "target_id": "C17",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-10-06",
+      "source_ref": "S05",
+      "basis": "OFAC names a relationship without establishing the precise corporate office."
+    },
+    {
+      "source_id": "P41",
+      "target_id": "C17",
+      "relationship": "reported_board_chair_of",
+      "confidence": "MODERATE",
+      "date_observed": "2025-10-28",
+      "source_ref": "R10",
+      "basis": "Single regional review of commercial registry filings. Filing not independently obtained."
+    },
+    {
+      "source_id": "P46",
+      "target_id": "P47",
+      "relationship": "nominee_for",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-10-06",
+      "source_ref": "T05",
+      "basis": "Treasury identifies this nominal substitution."
+    },
+    {
+      "source_id": "P35",
+      "target_id": "P47",
+      "relationship": "sibling_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-10-06",
+      "source_ref": "T05",
+      "basis": "Family relationship only."
+    },
+    {
+      "source_id": "P34",
+      "target_id": "C18",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-04-23",
+      "source_ref": "S08",
+      "basis": "Mexican companies listed separately from US blocked property."
+    },
+    {
+      "source_id": "P34",
+      "target_id": "C19",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-04-23",
+      "source_ref": "S08",
+      "basis": "Mexican companies listed separately from US blocked property."
+    },
+    {
+      "source_id": "P34",
+      "target_id": "C20",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-04-23",
+      "source_ref": "S08",
+      "basis": "Mexican companies listed separately from US blocked property."
+    },
+    {
+      "source_id": "P36",
+      "target_id": "C22",
+      "relationship": "controls_per_treasury",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-03-31",
+      "source_ref": "T06",
+      "basis": "Treasury attributes control."
+    },
+    {
+      "source_id": "P36",
+      "target_id": "F02",
+      "relationship": "historically_served",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-03-31",
+      "source_ref": "T06",
+      "basis": "Historical client attribution. No inference of continuing cooperation."
+    },
+    {
+      "source_id": "P36",
+      "target_id": "P31",
+      "relationship": "historically_served_faction_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-03-31",
+      "source_ref": "T06",
+      "basis": "Historical client attribution. No direct payment to this person inferred."
+    },
+    {
+      "source_id": "P37",
+      "target_id": "C23",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-03-31",
+      "source_ref": "S06",
+      "basis": "Separate corporate entries."
+    },
+    {
+      "source_id": "P37",
+      "target_id": "C24",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-03-31",
+      "source_ref": "S06",
+      "basis": "Separate corporate entries."
+    },
+    {
+      "source_id": "P48",
+      "target_id": "P37",
+      "relationship": "recruiter_for_network_of",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-03-31",
+      "source_ref": "T06",
+      "basis": "Treasury identifies the recruitment role."
+    },
+    {
+      "source_id": "P42",
+      "target_id": "F01",
+      "relationship": "sentenced_in_related_case",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-11-13",
+      "source_ref": "J11",
+      "basis": "DOJ sentence. "
+    },
+    {
+      "source_id": "P38",
+      "target_id": "F01",
+      "relationship": "financial_assistance_attributed_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2024-07-01",
+      "source_ref": "T07",
+      "basis": "Treasury describes services. No link to the May 2026 address set inferred."
+    },
+    {
+      "source_id": "P39",
+      "target_id": "F01",
+      "relationship": "financial_assistance_attributed_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2024-07-01",
+      "source_ref": "T07",
+      "basis": "Treasury describes services. No link to the May 2026 address set inferred."
+    },
+    {
+      "source_id": "P40",
+      "target_id": "F01",
+      "relationship": "financial_assistance_attributed_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2024-07-01",
+      "source_ref": "T07",
+      "basis": "Treasury describes services. No link to the May 2026 address set inferred."
+    },
+    {
+      "source_id": "P40",
+      "target_id": "P39",
+      "relationship": "directed_by_per_treasury",
+      "confidence": "CONFIRMED",
+      "date_observed": "2024-07-01",
+      "source_ref": "T07",
+      "basis": "Treasury describes instructions within the financial network."
+    },
+    {
+      "source_id": "P07",
+      "target_id": "W01",
+      "relationship": "listed_eth_identifier",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "S04",
+      "basis": "OFAC attribution on the action date, repeated in S07. No evidence of a transaction or present custody."
+    },
+    {
+      "source_id": "P07",
+      "target_id": "W02",
+      "relationship": "listed_eth_identifier",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "S04",
+      "basis": "OFAC attribution on the action date, repeated in S07. No evidence of a transaction or present custody."
+    },
+    {
+      "source_id": "P07",
+      "target_id": "W03",
+      "relationship": "listed_eth_identifier",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "S04",
+      "basis": "OFAC attribution on the action date, repeated in S07. No evidence of a transaction or present custody."
+    },
+    {
+      "source_id": "P07",
+      "target_id": "W04",
+      "relationship": "listed_eth_identifier",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "S04",
+      "basis": "OFAC attribution on the action date, repeated in S07. No evidence of a transaction or present custody."
+    },
+    {
+      "source_id": "P07",
+      "target_id": "W05",
+      "relationship": "listed_eth_identifier",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "S04",
+      "basis": "OFAC attribution on the action date, repeated in S07. No evidence of a transaction or present custody."
+    },
+    {
+      "source_id": "P08",
+      "target_id": "W06",
+      "relationship": "listed_eth_identifier",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-20",
+      "source_ref": "S04",
+      "basis": "OFAC attribution on the action date, repeated in S07. No inference of cash-out or present custody."
+    },
+    {
+      "source_id": "P14",
+      "target_id": "C27",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "Listed corporate link. No precise ownership stake inferred."
+    },
+    {
+      "source_id": "P14",
+      "target_id": "C28",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "Listed corporate link. No precise ownership stake inferred."
+    },
+    {
+      "source_id": "P14",
+      "target_id": "C29",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "Listed corporate link. No precise ownership stake inferred."
+    },
+    {
+      "source_id": "P14",
+      "target_id": "C30",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "Listed corporate link. No precise ownership stake inferred."
+    },
+    {
+      "source_id": "P14",
+      "target_id": "C31",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "Listed corporate link. No precise ownership stake inferred."
+    },
+    {
+      "source_id": "P14",
+      "target_id": "C32",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "Listed corporate link. No precise ownership stake inferred."
+    },
+    {
+      "source_id": "P14",
+      "target_id": "C33",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "Listed corporate link. No precise ownership stake inferred."
+    },
+    {
+      "source_id": "C27",
+      "target_id": "L01",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "OFAC lists the municipality."
+    },
+    {
+      "source_id": "C28",
+      "target_id": "L01",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "OFAC lists the municipality."
+    },
+    {
+      "source_id": "C29",
+      "target_id": "L01",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "OFAC lists the municipality."
+    },
+    {
+      "source_id": "C30",
+      "target_id": "L01",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "OFAC lists the municipality."
+    },
+    {
+      "source_id": "C31",
+      "target_id": "L01",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "OFAC lists the municipality."
+    },
+    {
+      "source_id": "C32",
+      "target_id": "L01",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "OFAC lists the municipality."
+    },
+    {
+      "source_id": "C33",
+      "target_id": "L01",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-06-09",
+      "source_ref": "S01",
+      "basis": "OFAC lists the municipality."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C34",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC names the same person across distinct businesses."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C35",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC names the same person across distinct businesses."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C36",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC names the same person across distinct businesses."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C37",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC names the same person across distinct businesses."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C38",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC names the same person across distinct businesses."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C39",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC names the same person across distinct businesses."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C40",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC names the same person across distinct businesses."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C41",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC names the same person across distinct businesses."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C42",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC names the same person across distinct businesses."
+    },
+    {
+      "source_id": "P16",
+      "target_id": "C43",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "OFAC names the same person across distinct businesses."
+    },
+    {
+      "source_id": "P44",
+      "target_id": "C44",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Separate transportation business in the same action."
+    },
+    {
+      "source_id": "C34",
+      "target_id": "L02",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Municipality in the OFAC entry."
+    },
+    {
+      "source_id": "C36",
+      "target_id": "L02",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Municipality in the OFAC entry."
+    },
+    {
+      "source_id": "C37",
+      "target_id": "L02",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Municipality in the OFAC entry."
+    },
+    {
+      "source_id": "C39",
+      "target_id": "L02",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Municipality in the OFAC entry."
+    },
+    {
+      "source_id": "C41",
+      "target_id": "L02",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Municipality in the OFAC entry."
+    },
+    {
+      "source_id": "C44",
+      "target_id": "L02",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Municipality in the OFAC entry."
+    },
+    {
+      "source_id": "C35",
+      "target_id": "L03",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Municipality in the OFAC entry."
+    },
+    {
+      "source_id": "C38",
+      "target_id": "L03",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Municipality in the OFAC entry."
+    },
+    {
+      "source_id": "C40",
+      "target_id": "L03",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Municipality in the OFAC entry."
+    },
+    {
+      "source_id": "C42",
+      "target_id": "L03",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Municipality in the OFAC entry."
+    },
+    {
+      "source_id": "C43",
+      "target_id": "L18",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-09-18",
+      "source_ref": "S02",
+      "basis": "Use the filing location, not a city word in the business name."
+    },
+    {
+      "source_id": "C18",
+      "target_id": "L18",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-04-23",
+      "source_ref": "S08",
+      "basis": "OFAC lists a municipality. Co-location is not common ownership."
+    },
+    {
+      "source_id": "C19",
+      "target_id": "L18",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-04-23",
+      "source_ref": "S08",
+      "basis": "OFAC lists a municipality. Co-location is not common ownership."
+    },
+    {
+      "source_id": "C20",
+      "target_id": "L18",
+      "relationship": "listed_in",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-04-23",
+      "source_ref": "S08",
+      "basis": "OFAC lists a municipality. Co-location is not common ownership."
+    },
+    {
+      "source_id": "P37",
+      "target_id": "C45",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-03-31",
+      "source_ref": "S06",
+      "basis": "OFAC commercial link."
+    },
+    {
+      "source_id": "P37",
+      "target_id": "C46",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-03-31",
+      "source_ref": "S06",
+      "basis": "OFAC commercial link."
+    },
+    {
+      "source_id": "P37",
+      "target_id": "C47",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-03-31",
+      "source_ref": "S06",
+      "basis": "OFAC commercial link."
+    },
+    {
+      "source_id": "P37",
+      "target_id": "C48",
+      "relationship": "linked_by_ofac_to",
+      "confidence": "CONFIRMED",
+      "date_observed": "2025-03-31",
+      "source_ref": "S06",
+      "basis": "OFAC commercial link."
+    },
+    {
+      "source_id": "P49",
+      "target_id": "F01",
+      "relationship": "allegedly_served_via_finance_network",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-22",
+      "source_ref": "J09",
+      "basis": "Prosecutors allege the organization served both clients. No joint cartel operation or faction assignment inferred."
+    },
+    {
+      "source_id": "P49",
+      "target_id": "F07",
+      "relationship": "allegedly_served_via_finance_network",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-22",
+      "source_ref": "J09",
+      "basis": "Prosecutors allege the organization served both clients. No joint cartel operation or faction assignment inferred."
+    },
+    {
+      "source_id": "P50",
+      "target_id": "F01",
+      "relationship": "allegedly_served_via_finance_network",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-22",
+      "source_ref": "J09",
+      "basis": "Prosecutors allege the organization served both clients. No joint cartel operation or faction assignment inferred."
+    },
+    {
+      "source_id": "P50",
+      "target_id": "F07",
+      "relationship": "allegedly_served_via_finance_network",
+      "confidence": "CONFIRMED",
+      "date_observed": "2026-05-22",
+      "source_ref": "J09",
+      "basis": "Prosecutors allege the organization served both clients. No joint cartel operation or faction assignment inferred."
+    }
+  ],
+  "sources": [
+    {
+      "id": "T01",
+      "title": "June 2025 faction and business action",
+      "url": "https://home.treasury.gov/news/press-releases/sb0161",
+      "date": "2025-06-09",
+      "publisher": "Treasury"
+    },
+    {
+      "id": "T02",
+      "title": "Baja California regional designations",
+      "url": "https://home.treasury.gov/news/press-releases/sb0252",
+      "date": "2025-09-18",
+      "publisher": "Treasury"
+    },
+    {
+      "id": "T03",
+      "title": "September 2026 regional action",
+      "url": "https://home.treasury.gov/news/press-releases/sb0636",
+      "date": "2026-09-29",
+      "publisher": "Treasury"
+    },
+    {
+      "id": "T04",
+      "title": "Treasury account of finance roles",
+      "url": "https://home.treasury.gov/news/press-releases/sb0503",
+      "date": "2026-05-20",
+      "publisher": "Treasury"
+    },
+    {
+      "id": "T05",
+      "title": "Corporate history and representation",
+      "url": "https://home.treasury.gov/news/press-releases/sb0272",
+      "date": "2025-10-06",
+      "publisher": "Treasury"
+    },
+    {
+      "id": "T06",
+      "title": "Finance providers and commercial links",
+      "url": "https://home.treasury.gov/news/press-releases/sb0064",
+      "date": "2025-03-31",
+      "publisher": "Treasury"
+    },
+    {
+      "id": "T07",
+      "title": "Cross-border financial services",
+      "url": "https://home.treasury.gov/news/press-releases/jy2439",
+      "date": "2024-07-01",
+      "publisher": "Treasury"
+    },
+    {
+      "id": "T08",
+      "title": "Importer and business links",
+      "url": "https://home.treasury.gov/news/press-releases/sb0468",
+      "date": "2026-04-23",
+      "publisher": "Treasury"
+    },
+    {
+      "id": "S01",
+      "title": "Mazatlán entries",
+      "url": "https://ofac.treasury.gov/recent-actions/20250609",
+      "date": "2025-06-09",
+      "publisher": "OFAC"
+    },
+    {
+      "id": "S02",
+      "title": "Rosarito entities and folios",
+      "url": "https://ofac.treasury.gov/recent-actions/20250918",
+      "date": "2025-09-18",
+      "publisher": "OFAC"
+    },
+    {
+      "id": "S03",
+      "title": "Baja California corporate entries",
+      "url": "https://ofac.treasury.gov/recent-actions/20260929",
+      "date": "2026-09-29",
+      "publisher": "OFAC"
+    },
+    {
+      "id": "S04",
+      "title": "ETH identifier assignments",
+      "url": "https://ofac.treasury.gov/recent-actions/20260520",
+      "date": "2026-05-20",
+      "publisher": "OFAC"
+    },
+    {
+      "id": "S05",
+      "title": "Company formation dates",
+      "url": "https://ofac.treasury.gov/recent-actions/20251006",
+      "date": "2025-10-06",
+      "publisher": "OFAC"
+    },
+    {
+      "id": "S06",
+      "title": "Commercial entries",
+      "url": "https://ofac.treasury.gov/recent-actions/20250331",
+      "date": "2025-03-31",
+      "publisher": "OFAC"
+    },
+    {
+      "id": "S07",
+      "title": "Notice 2026-10518, first list, entries 2–4",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-27/html/2026-10518.htm",
+      "date": "2026-05-27",
+      "publisher": "Federal Register"
+    },
+    {
+      "id": "S08",
+      "title": "Corporate entries",
+      "url": "https://ofac.treasury.gov/recent-actions/20260423",
+      "date": "2026-04-23",
+      "publisher": "OFAC"
+    },
+    {
+      "id": "J01",
+      "title": "Zambada García sentence and forfeiture",
+      "url": "https://www.justice.gov/opa/pr/co-founder-sinaloa-cartel-ismael-el-mayo-zambada-garcia-sentenced-life-prison-and-ordered",
+      "date": "2026-07-20",
+      "publisher": "DOJ"
+    },
+    {
+      "id": "J02",
+      "title": "Plea announced in July 2025",
+      "url": "https://www.justice.gov/usao-ndil/pr/ovidio-guzman-lopez-son-el-chapo-and-head-sinaloa-cartel-pleads-guilty-federal-drug",
+      "date": "2025-07-11",
+      "publisher": "DOJ · ND Illinois"
+    },
+    {
+      "id": "J03",
+      "title": "Plea announced in December 2025",
+      "url": "https://www.justice.gov/opa/pr/joaquin-guzman-lopez-son-el-chapo-and-leader-sinaloa-cartel-pleads-guilty-federal-drug",
+      "date": "2025-12-02",
+      "publisher": "DOJ"
+    },
+    {
+      "id": "J04",
+      "title": "Count 1, paragraphs 3–6, historical affiliations",
+      "url": "https://www.justice.gov/usao-ndil/media/1429581/dl?inline=",
+      "date": "2026-02-26",
+      "publisher": "ND Illinois"
+    },
+    {
+      "id": "J05",
+      "title": "Arrests announced in Guasave",
+      "url": "https://www.justice.gov/opa/pr/senior-leader-sinaloa-cartel-and-one-fbis-ten-most-wanted-fugitives-arrested-mexico",
+      "date": "2026-11-21",
+      "publisher": "DOJ"
+    },
+    {
+      "id": "J09",
+      "title": "Joint-client allegations",
+      "url": "https://www.justice.gov/usao-edva/pr/members-transnational-money-laundering-organization-charged-laundering-cartel-funds",
+      "date": "2026-05-22",
+      "publisher": "DOJ · ED Virginia"
+    },
+    {
+      "id": "J11",
+      "title": "Financial case sentencing",
+      "url": "https://www.justice.gov/usao-sdca/pr/money-launderer-sentenced-laundering-52-million-sinaloa-cartel-part-ongoing-homeland",
+      "date": "2026-11-13",
+      "publisher": "DOJ · SD California"
+    },
+    {
+      "id": "J15",
+      "title": "Historical regional role",
+      "url": "https://www.justice.gov/usao-sdca/pr/alleged-boss-violent-sinaloa-cartel-indicted-drug-firearm-and-material-support",
+      "date": "2026-03-03",
+      "publisher": "DOJ · SD California"
+    },
+    {
+      "id": "R01",
+      "title": "Regional analyst on succession",
+      "url": "https://www.noroeste.com.mx/nacional/la-caida-del-otro-chapo-un-respiro-para-los-chapitos-y-el-riesgo-de-una-nueva-disputa-criminal-en-sinaloa-GE27540677",
+      "date": "2026-11-22",
+      "publisher": "Animal Político via Noroeste"
+    },
+    {
+      "id": "R02",
+      "title": "Guamúchil–Guasave closure",
+      "url": "https://www.noroeste.com.mx/seguridad/permanece-cerrada-la-carretera-guamuchil-guasave-tras-jornada-violenta-y-operativo-federal-en-el-norte-de-sinaloa-EB27516662",
+      "date": "2026-11-21",
+      "publisher": "Noroeste"
+    },
+    {
+      "id": "R03",
+      "title": "Guasave chamber on shop hours",
+      "url": "https://lineadirectaportal.com/sinaloa/a-dos-semanas-de-enfrentamientos-armados-en-guasave-comercios-regresan-a-horarios-normales-2026-12-04__1748412",
+      "date": "2026-12-04",
+      "publisher": "Línea Directa"
+    },
+    {
+      "id": "R08",
+      "title": "Rosario closure and separate México 15 crash",
+      "url": "https://www.noroeste.com.mx/elsur/cierre-de-la-autopista-en-rosario-y-accidente-en-la-carretera-libre-en-concordia-complica-circulacion-FI27582502",
+      "date": "2026-11-24",
+      "publisher": "Noroeste"
+    },
+    {
+      "id": "R10",
+      "title": "Regional reporting on a company register",
+      "url": "https://riodoce.mx/2025/10/28/funcionarios-y-ex-funcionarios-implicados-en-red-de-empresas-ligadas-a-los-chapitos/",
+      "date": "2025-10-28",
+      "publisher": "Ríodoce"
+    },
+    {
+      "id": "R11",
+      "title": "State official on later events",
+      "url": "https://www.noroeste.com.mx/amp/culiacan/hechos-violentos-en-norte-de-sinaloa-son-aislados-y-no-tienen-nada-que-ver-con-captura-de-el-chapo-isidro-sspe-JP27824296",
+      "date": "2026-12-04",
+      "publisher": "Noroeste"
+    },
+    {
+      "id": "V01",
+      "title": "Ethereum address attributions, see address list",
+      "url": "https://www.trmlabs.com/resources/blog/ofac-sanctions-sinaloa-cartel-network-including-six-ethereum-addresses",
+      "date": "2026-05-20",
+      "publisher": "TRM Labs"
+    },
+    {
+      "id": "M02",
+      "title": "ICD 203, Analytic Standards, uncertainty and sourcing",
+      "url": "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf",
+      "date": "Reference",
+      "publisher": "ODNI"
+    }
+  ]
+}

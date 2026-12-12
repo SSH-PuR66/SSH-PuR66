@@ -1,10 +1,29 @@
-# Monstros
+# Monstros · El Polvorín
 
-A Cartel Kit vehicle study combining a licensed historical photograph, attributed source records, and a real-time WebGL 2 scene. Three original truck meshes interpret the visible body proportions, enclosed plating, wheels, and roof fixtures in the references. They are authored visual studies, not measured reconstructions or photogrammetry. Movement, damage, and outcomes remain game abstractions; the historical archive does not calibrate the engine.
+[Play the duel](https://sergrdz.pages.dev/labs/monstros/) · [3D garage](https://sergrdz.pages.dev/labs/monstros/?garage=1) · [Watch a round](https://sergrdz.pages.dev/labs/monstros/?duel=1)
 
-## Run and inspect
+Los Cobres and Las Ánimas are two fictional cartel crews disputing a scrapyard in Sonora. Choose Cinder, Vanta or Chalk, then take the wheel against the other crew. Play a single duel or a first-to-two series. A draw awards neither side a point. Each subsequent round gets a fresh seed. Golden hour, blue hour and overcast lighting rotate across the series.
 
-Serve this directory through a static web server, or use the published portfolio lab. The browser requires WebGL 2. Three.js 0.186.1 and OrbitControls are pinned and served locally from `vendor/`; no external renderer CDN, API key, or service is needed. Photograph, source records, and all scene assets are served locally. External historical sources are visited only when their links are followed.
+![Cinder in the garage](./garage.webp)
+
+## Driving
+
+| Input | Action |
+|---|---|
+| W / S or up / down arrows | Forward and reverse |
+| A / D or left / right arrows | Steer |
+| Space or primary mouse button on the canvas | Fire arcade pulses |
+| Q / E | Manual aim |
+| Shift / X | Boost and brake |
+| P / R | Pause and resume, or reset the current round |
+
+On a touchscreen hold multiple controls at once. The settings button opens the driving guide, graphics and touch options. The garage lets you rotate each vehicle, zoom and preview wear. Watch mode runs a seeded computer duel. The replay studio saves and checks individual rounds. Scores in the surrounding series do not change the 30-tick simulation.
+
+## Local run
+
+Serve the repository root with a static web server and open /labs/monstros/. Three.js and OrbitControls are included locally under their accompanying MIT license. The Anton typeface is included under the SIL Open Font License. Direct links with ?play=1, ?duel=1 and ?embed=1 are supported. Use ?plan=1 to check the overhead renderer on a WebGL-capable device.
+
+The 3D camera interpolates between fixed simulation states. Lower detail limits the render rate. Reduced motion quiets camera animation and impact effects. The overhead canvas shares the same inputs, simulation and replay data. Sound is synthesized locally and starts only after you enable it.
 
 From the repository root:
 
@@ -14,15 +33,8 @@ node labs/monstros/tests3d.mjs
 node labs/monstros/tests-mesh-detail.mjs
 node labs/monstros/tests-presentation.mjs
 node labs/monstros/tests-play.mjs
+node labs/monstros/series-tests.mjs
 ```
-
-The browser opens in the garage. Choose any of the three truck studies, drag to orbit, scroll to zoom, and use the damage slider to inspect or repair the mesh. Drive & fight gives you control of the first vehicle against an arcade opponent. W/S or Up/Down drive and reverse, A/D or Left/Right steer, Space fires, Shift boosts, X brakes, Q/E aims the turret, P pauses and R resets. Aim assist tracks the rival unless overridden by manual aim. Rechargeable boost has an exhaustion lock until its recovery threshold. The camera follows the player during driving; pause to inspect from other angles. The mini-map identifies the player in white and the rival in red. Touch buttons support simultaneous held inputs and release when a pointer is cancelled or focus leaves the game.
-
-Watch runs the unchanged autonomous v1 duel. Its Action director switches close camera subjects every six simulated seconds; Wide cinematic, either Follow camera, and Free orbit remain available. Golden hour, Blue hour and Overcast change the lighting without changing the match. Expand uses native fullscreen, with an in-page fallback. Sound is synthesized locally and starts only after selecting Sound on.
-
-Select a pairing and integer seed, then start, pause, single-step, or reset. Watch-mode keyboard controls use Space for playback, Right Arrow for one paused step, and R to reset. Driving stays at normal time; Watch permits playback-speed changes. Reduced-motion preferences keep the initial scene still and pause an active match if that preference changes. Hiding the page or scrolling the arena off screen also pauses playback and quiets audio. Losing window focus pauses and releases driving input. Auto detail disables shadows on narrow screens; Low detail caps the pixel ratio at one. `?play=1` opens paused driving; `?duel=1` opens paused Watch mode.
-
-The `?embed=1` view is the compact version used on the Cartel Kit page. It uses the same engine and controls.
 
 ## Rules and evidence boundary
 

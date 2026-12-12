@@ -6,6 +6,8 @@ I study cybersecurity at Iona University and am looking for a summer 2027 intern
 
 ## Recent investigations
 
+**Who takes over in Guasave?** I left that field blank. The records put a date on the arrest and on the road closures. They don’t name a successor. I also checked six wallet attributions against two official records and traced where a third account disagreed. [Read the study](https://sergrdz.pages.dev/case-studies/sinaloa/) · [Explore the graph](https://sergrdz.pages.dev/case-studies/sinaloa/explorer) · [Public data and sources](case-studies/sinaloa)
+
 **Which process wrote `MediumInstStart.exe`?** In one public SHARDLOADER run, `Project Proposal.exe` wrote a file with the same SHA-256 as itself. I checked the writer against the process tree. The 72 KB file pictured in the original report remains unidentified. [File event, hash and process tree](https://sergrdz.pages.dev/labs/binary-boundary/shardloader-disk/#writer-records)
 
 **Which urllib3 upgrade fixed both issues?** Version 2.7.0 fixed a redirect that forwarded sensitive headers. Version 2.8.0 added the limit on chunk-line length. I checked the tagged parser against the upstream advisory and found a one-digit discrepancy. The code enforces 65,536 bytes. [Release comparison](https://sergrdz.pages.dev/labs/cve-replay/#release-guidance) · [Parser limit and upstream sources](https://sergrdz.pages.dev/labs/cve-replay/chunk-lines/#boundary-title)
@@ -37,7 +39,7 @@ The hard part is separating a convincing explanation from a result that survives
 
 [Prompt Boundary](https://sergrdz.pages.dev/labs/prompt-boundary/) compares retrieved-document instruction smuggling and forged tool-result roles in a deterministic model. Entry 003 adds role-serialization controls. Its 33 checks exercise the local fixture.
 
-[Monstros Arena](https://sergrdz.pages.dev/labs/monstros/?play=1) is a playable WebGL 2 vehicle duel with keyboard and touch driving, acceleration/reverse/braking, rechargeable boost, independent aim, firing, a progressing arcade opponent, and a garage for inspecting sculpted truck geometry. The v2 replay records canonical player inputs and reruns them to verify outcomes; the original autonomous v1 Watch mode remains available. Eighty-four checks cover both engines, hostile replay inputs, geometry, damage and bounded effects. Licensed historical references remain separate from fictional game mechanics and [Cartel Kit's model audit](https://sergrdz.pages.dev/case-studies/cartelkit). [Source and tests](https://github.com/SSH-PuR66/SSH-PuR66/tree/main/labs/monstros).
+[Monstros · El Polvorín](https://sergrdz.pages.dev/labs/monstros/) is my 3D truck duel set in a Sonoran scrapyard. Pick a truck and play a single round or take the series by winning two. The two cartel crews are fictional. I kept the simulation on a fixed clock so I can play the same inputs back and check the outcome, even in the overhead view. [Garage](https://sergrdz.pages.dev/labs/monstros/?garage=1) · [Source and tests](labs/monstros) · [Cartel Kit research](https://sergrdz.pages.dev/case-studies/cartelkit)
 
 [Discuss a scoped project](https://sergrdz.pages.dev/work-with-me): a bounded source review, a reproducible fixture, or an interactive technical demo. Deliverables, fee, schedule and acceptance criteria are agreed before work begins.
 

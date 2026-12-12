@@ -186,6 +186,133 @@ function scrubGeometry() {
   const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));geometry.setAttribute('uv',new THREE.Float32BufferAttribute(uvs,2));geometry.computeVertexNormals();return geometry;
 }
 
+// Hand-painted deshuesadero boards. The lettering is generated locally so no
+// external image or font requests can interrupt the opening shot.
+function billboard(title,subtitle,accent){
+  return canvasTexture(1024,288,(c,w,h)=>{
+    const random=seeded(0xa31e);
+    c.fillStyle='#231923';c.fillRect(0,0,w,h);
+    c.strokeStyle=accent;c.lineWidth=9;c.strokeRect(12,12,w-24,h-24);
+    c.save();c.translate(135,h*.5);c.fillStyle=accent;
+    for(let i=0;i<26;i++){
+      c.rotate(TAU/26);c.beginPath();c.moveTo(-3,-61);c.lineTo(0,-(i%2?82:110));c.lineTo(3,-61);c.fill();
+    }
+    c.fillStyle='#ffe59e';c.beginPath();c.arc(0,0,53,0,TAU);c.fill();
+    c.fillStyle='#241a23';
+    for(let y=0;y<=47;y+=12)c.fillRect(-55,y,110,2+y*.12);
+    c.restore();
+    c.fillStyle='#ffdfab';c.font='900 145px Impact, Arial Black, sans-serif';
+    c.textAlign='center';c.fillText(title,618,170,745);
+    c.fillStyle=accent;c.font='bold 42px sans-serif';c.fillText(subtitle,616,235,745);
+    c.fillRect(249,194,110,4);c.fillRect(877,194,110,4);
+    for(let i=0;i<2500;i++){
+      c.fillStyle=i%3?'#1e0d1b52':'#f3c37f44';
+      c.fillRect(random()*w,random()*h,.5+random()*5,.4+random()*2);
+    }
+    for(let x=32;x<w;x+=80){
+      c.fillStyle='#efe1b6';c.fillRect(x,35,5,5);c.fillRect(x,h-40,5,5);
+      c.fillStyle='#40150e73';c.fillRect(x,40,4,random()*37);
+    }
+  });
+}
+
+function dressYard(group,cube){
+  const beams=[],bulbs=[],cables=[],flags=[],dye=[],spines=[];
+  const iron='#493438',rust='#833e2d',orange='#ff723d',jade='#66e7cf';
+  const beam=(x,y,z,sx,sy,sz,ry=0,color=iron)=>beams.push({x,y,z,sx,sy,sz,ry,color});
+  const lamp=(x,y,z,sx,sy,sz,ry,color)=>bulbs.push({x,y,z,sx,sy,sz,ry,color});
+  const boards=[
+    ['EL POLVORÍN','DESHUESADERO',orange,12,-13,.19,14,24],
+    ['LOS COBRES','PATIO  01',orange,117,37,-Math.PI/2,10,28],
+    ['LAS ÁNIMAS','PATIO  02',jade,-14,46,Math.PI/2,9,25],
+    ['EL POLVORÍN','DESHUESADERO',orange,55,79,Math.PI,10,28],
+  ];
+  for(const [title,subtitle,accent,x,z,ry,y,w] of boards){
+    const h=w*9/32,cs=Math.cos(ry),sn=Math.sin(ry);
+    const paint=billboard(title,subtitle,accent);
+    const sign=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({
+      map:paint,color:paint?'#ffffff':rust,toneMapped:false
+    }));
+    sign.name='hand-lettered-'+title;
+    sign.position.set(x,y,z);sign.rotation.y=ry;group.add(sign);
+    beam(x-sn*.22,y,z-cs*.22,w+.36,h+.36,.38,ry);
+    for(const side of [-1,1]){
+      const bx=x+side*cs*w*.34-sn*.48,bz=z-side*sn*w*.34-cs*.48;
+      beam(bx,y*.5-.5,bz,.35,y+1,.36,ry);
+      lamp(bx,y+h*.5+.19,bz,2.45,.084,.25,ry,'#fff7c7');
+    }
+    for(let i=1;i<=3;i++)beam(x-sn*.48,y-h*.5-i*1.35,z-cs*.48,w*.7,.095,.13,ry,rust);
+  }
+  // One batch of suspended cloth and another of amber bulbs span the yard.
+  const color=new THREE.Color();
+  for(const [x0,z0,dx,dz] of [[-29,-22,145,0],[113,-16,0,102],[-15,74,126,0]]){
+    const ax=dx/5,az=dz/5;
+    for(let i=0;i<=5;i++){
+      const x=x0+ax*i,z=z0+az*i;
+      beam(x,5,z,.27,12,.27);beam(x,10.2,z,dx?.2:3.2,.2,dx?3.2:.2);
+      if(i===5)continue;
+      const at=u=>[x+ax*u,10-10*u*(1-u),z+az*u];
+      for(let n=0;n<14;n++){
+        const a=at(n/14),b=at((n+1)/14);
+        cables.push(...a,...b);
+        if(n%2===0)lamp(...a,.13,.2,.13,0,'#ffcc7d');
+        const tip=at((n+.52)/14);
+        tip[1]-=1.27;
+        flags.push(...a,...b,...tip);
+        color.set([orange,'#faab48',jade,'#e53c39','#443559'][(n+3*i)%5]);
+        for(let k=0;k<3;k++)dye.push(color.r,color.g,color.b);
+      }
+    }
+  }
+  const bunting=new THREE.BufferGeometry();
+  bunting.setAttribute('position',new THREE.Float32BufferAttribute(flags,3));
+  bunting.setAttribute('color',new THREE.Float32BufferAttribute(dye,3));
+  const cloth=new THREE.Mesh(bunting,new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide}));
+  cloth.name='festival-bunting';group.add(cloth);
+  const wires=new THREE.BufferGeometry();
+  wires.setAttribute('position',new THREE.Float32BufferAttribute(cables,3));
+  group.add(new THREE.LineSegments(wires,new THREE.LineBasicMaterial({color:iron})));
+
+  // Scrap stacks on the distant perimeter and striped lights at the floor.
+  const random=seeded(0xc0b4e);
+  const metals=['#6b6148','#884e39','#4d6063','#927658','#44414b'];
+  for(let i=0;i<60;i++){
+    const x=i<30?122+random()*6:random()*100,z=i<30?random()*71:83+random()*4;
+    for(let j=0;j<1+i%4;j++)beam(x,j*1.18+.3,z,4.7,1.17,2.3,random()*.45,metals[(i+j)%5]);
+    if(i%3===0)lamp(x,2.2,z,2,.09,.1,0,orange);
+  }
+  for(let i=0;i<16;i++){
+    const x=i<8?-4:104,z=2+(i%8)*8;
+    beam(x,.44,z,.7,.93,6.8,0,i%2?'#655b5c':'#aca28d');
+    lamp(x,.96,z,.39,.075,4.3,0,i<8?orange:jade);
+  }
+  for(let i=0;i<24;i++){
+    const x=i<12?-29+random()*12:random()*117,z=i<12?31+random()*56:-32+random()*10;
+    const h=3.4+random()*4.9;
+    const stem=(xx,y,h,r,rz=0)=>spines.push({x:xx,y,z,sx:r,sy:h,sz:r,rz,color:'#375248'});
+    stem(x,h*.5-.24,h+.65,.36);
+    for(const side of [-1,1]){
+      const y=h*(.27+random()*.22),offset=x+side*.96;
+      stem(x+side*.47,y,1.2,.25,Math.PI/2);
+      stem(offset,y+h*.14,h*.34,.25);
+    }
+  }
+  const steel=new THREE.MeshStandardMaterial({color:'#fff0ea',roughness:.84});
+  const border=instances(group,cube,steel,'industrial-horizon',beams);border.castShadow=false;
+  const practicals=instances(group,cube,new THREE.MeshBasicMaterial({toneMapped:false}),'yard-lamps',bulbs);
+  practicals.castShadow=false;
+  const cactus=instances(group,new THREE.CylinderGeometry(.76,1,1,7),steel,'desert-cardon',spines);
+  cactus.castShadow=false;
+  group.userData.flutter=time=>{
+    const positions=bunting.attributes.position;
+    for(let k=2;k<positions.count;k+=3){
+      const wave=time*2.2+flags[k*3]*.37+flags[k*3+2]*.28;
+      positions.setXYZ(k,flags[k*3]+Math.sin(wave)*.32,flags[k*3+1]+.15*Math.sin(wave*1.3),flags[k*3+2]+.38*Math.cos(wave));
+    }
+    positions.needsUpdate=true;
+  };
+}
+
 /** Creates an owned, static scene group. Lighting, fog and camera belong to the caller. */
 export function createTerrain() {
   const group = new THREE.Group(); group.name = 'monstros-desert-yard';
@@ -359,7 +486,8 @@ export function createTerrain() {
       color: i % 3 ? '#908774' : '#a27b58' });
   }
   instances(group, new THREE.CylinderGeometry(1, 1, 1, 12), materials.rust, 'shed-stored-drums', drums);
-  group.userData.staticMeshBudget = 'Instanced gravel, scrub, ribs, fence, drums and concrete; four distant ridge meshes.';
+  dressYard(group,cube);
+  group.userData.staticMeshBudget = 'Instanced yard, four ridge meshes and shared festival cloth geometry.';
   return group;
 }
 
